@@ -1,4 +1,4 @@
-<img src="https://github.com/kubeflow/website/blob/master/assets/icons/logo.svg" align="right" height="275" width="277" alt="Kubeflow logo">
+<img src="https://github.com/kubeflow/website/blob/master/assets/icons/logo.svg" align="right" height="150" width="150" alt="Kubeflow logo">
 
 We're holding a Kubeflow doc sprint. That's like a hackathon for docs. Over the
 course of three days, we'll develop tutorials and fix documentation bugs. You
