@@ -17,9 +17,9 @@ work on it.
 
 ## Coming soon
 
++   Agenda
 +   Specs for the tutorials we want to create
 +   Bug hot list
-+   Plus, from the tech writer:
 +   Sprinters guide
 +   Guide to updating the docs
 +   Tutorial template
