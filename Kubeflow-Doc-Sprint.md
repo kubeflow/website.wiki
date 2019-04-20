@@ -7,8 +7,8 @@ can join us at the Google office in Seattle, or work remotely from anywhere.
 ## Details
 
 When: **July 10-12, 2019**  
-Where: **Google Seattle** (details coming soon) **and** **remote**.   
-Who: **You!** Kubeflow community, engineers, tech writers, ...
+Where: **Google's offices in [Kirkland, WA](https://goo.gl/maps/LhHLquyvaCpjmRqr9)** (across the lake from Seattle) **and remote** (from your computer, anywhere).   
+Who: **You!** Kubeflow community, engineers, tech writers, product managers, UX researchers, designers, ...
 
 ## Defining what we want to achieve
 
