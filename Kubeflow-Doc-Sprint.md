@@ -10,6 +10,8 @@ When: **July 10-12, 2019**
 Where: **Google's offices in [Kirkland, WA](https://goo.gl/maps/LhHLquyvaCpjmRqr9)** (across the lake from Seattle) **and remote** (from your computer, anywhere).   
 Who: **You!** Kubeflow community, engineers, tech writers, product managers, UX researchers, designers, ...
 
+[Introductory deck](https://bit.ly/2GxOVTk)
+
 ## Defining what we want to achieve
 
 Here's our tutorial wish list: [bit.ly/2G4KjCK](https://bit.ly/2G4KjCK) - let's
