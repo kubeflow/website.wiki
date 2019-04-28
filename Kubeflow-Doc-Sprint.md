@@ -12,7 +12,11 @@ Who: **You!** Kubeflow community, engineers, tech writers, product managers, UX 
 
 [Introductory deck](https://bit.ly/2GxOVTk)
 
-## Defining what we want to achieve
+## Spread the word
+
+[Tweet #KubeflowDocSprint](http://twitter.com/?status=Build%20code%20samples%20and%20tutorials%20at%20the%20Kubeflow%20Doc%20Sprint%20%23KubeflowDocSprint%20https://github.com/kubeflow/website/wiki/Kubeflow-Doc-Sprint).
+
+## Define what we want to achieve
 
 Here's our tutorial wish list: [bit.ly/2G4KjCK](https://bit.ly/2G4KjCK) - let's
 work on it.
