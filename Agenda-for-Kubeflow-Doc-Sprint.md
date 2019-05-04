@@ -1,4 +1,4 @@
-Welcome to the agenda for the
+Welcome to the agenda (schedule) for the
 [Kubeflow Doc Sprint](/kubeflow/website/wiki/Kubeflow-Doc-Sprint).
 
 Notes:
