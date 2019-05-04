@@ -10,6 +10,8 @@ When: **July 10-12, 2019** (three days, Wednesday to Friday). <br>
 Where: **Google's offices in [Kirkland, WA](https://goo.gl/maps/LhHLquyvaCpjmRqr9)** (across the lake from Seattle) **and online** (from your computer, anywhere).<br>
 Who: **You!** Kubeflow community, engineers, tech writers, product managers, UX researchers, designers, ...
 
+Take a look at the day-by-day [agenda](/kubeflow/website/wiki/Agenda-for-Kubeflow-Doc-Sprint).
+
 ## Spread the word
 
 [Tweet #KubeflowDocSprint](http://twitter.com/?status=Build%20code%20samples%20and%20tutorials%20at%20the%20Kubeflow%20Doc%20Sprint%20%23KubeflowDocSprint%20https://github.com/kubeflow/website/wiki/Kubeflow-Doc-Sprint).
@@ -28,7 +30,6 @@ We’re planning some mini tutorials from UX researchers to help us shine up the
 
 ## Coming soon
 
-+   Agenda
 +   Bug hot list
 +   More in the sprinter's guide, including contacts, hot lists, etc.
 +   Tutorial template
