@@ -12,6 +12,12 @@ Who: **You!** Kubeflow community, engineers, tech writers, product managers, UX 
 
 Take a look at the day-by-day [agenda](/kubeflow/website/wiki/Agenda-for-Kubeflow-Doc-Sprint).
 
+## Sign up
+
+Complete the [signup form](https://medium.com/r/?url=https%3A%2F%2Fforms.gle%2FgrPdJJb8PGa5EMhb7) to let us know you're interested.
+
+In a doc sprint, every day is launch day. So join us at the inaugural Kubeflow Doc Sprint if you can!
+
 ## Spread the word
 
 [Tweet #KubeflowDocSprint](http://twitter.com/?status=Build%20code%20samples%20and%20tutorials%20at%20the%20Kubeflow%20Doc%20Sprint%20%23KubeflowDocSprint%20https://github.com/kubeflow/website/wiki/Kubeflow-Doc-Sprint).
