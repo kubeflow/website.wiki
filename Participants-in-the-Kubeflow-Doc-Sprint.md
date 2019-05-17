@@ -2,6 +2,6 @@ These are the people taking part in the [Kubeflow Doc Sprint](/kubeflow/website/
 
 :thought_balloon: Don't despair - more people coming soon!
 
-| Participant | Area of interest |
-| ----------- | ---------------- |
-| sarahmaddox | Technical writing |
+| Participant | Organization | Area of interest |
+| ----------- | ------------ | ---------------- |
+| sarahmaddox | Google       | Technical writing |
