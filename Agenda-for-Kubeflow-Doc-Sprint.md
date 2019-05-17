@@ -56,17 +56,17 @@ Choose partners or working groups.</td>
 </tr>
 <tr>
 <td>12.30pm</td>
-<td>Mini tut 1 (timezone 1)<br>
+<td>Mini tut 1<br>
 <em>(topic coming soon)</em></td>
-<td>Learning while you sprint: a mini tutorial from a UX or tech writing
-expert</td>
+<td>Learning while you sprint: a mini tutorial from a UX, tech writing,
+or engineering expert</td>
 </tr>
 <tr>
 <td>12.45pm</td>
-<td>Mini tut 2 (timezone 1)<br>
+<td>Mini tut 2<br>
 <em>(topic coming soon)</em></td>
-<td>Learning while you sprint: a mini tutorial from a UX or tech writing
-expert</td>
+<td>Learning while you sprint: a mini tutorial from a UX, tech writing,
+or engineering expert</td>
 </tr>
 <tr>
 <td><strong>1pm</strong></td>
@@ -87,17 +87,17 @@ expert</td>
 </tr>
 <tr>
 <td>4.30pm</td>
-<td>Mini tut 1 (repeated for timezone 2)<br>
+<td>Mini tut 3<br>
 <em>(topic coming soon)</em></td>
-<td>Learning while you sprint: a mini tutorial from a UX or tech writing
-expert</td>
+<td>Learning while you sprint: a mini tutorial from a UX, tech writing,
+or engineering expert</td>
 </tr>
 <tr>
 <td>4.45pm</td>
-<td>Mini tut 2 (repeated for timezone 2)<br>
+<td>Mini tut 4<br>
 <em>(topic coming soon)</em></td>
-<td>Learning while you sprint: a mini tutorial from a UX or tech writing
-expert</td>
+<td>Learning while you sprint: a mini tutorial from a UX, tech writing,
+or engineering expert</td>
 </tr>
 <tr>
 <td>5pm-6pm</td>
@@ -139,17 +139,17 @@ Realign our wish list; reform our working groups.</td>
 </tr>
 <tr>
 <td>12.30pm</td>
-<td>Mini tut 3 (timezone 1)<br>
+<td>Mini tut 5<br>
 <em>(topic coming soon)</em></td>
-<td>Learning while you sprint: a mini tutorial from a UX or tech writing
-expert</td>
+<td>Learning while you sprint: a mini tutorial from a UX, tech writing,
+or engineering expert</td>
 </tr>
 <tr>
 <td>12.45pm</td>
-<td>Mini tut 4 (timezone 1)<br>
+<td>Mini tut 6<br>
 <em>(topic coming soon)</em></td>
-<td>Learning while you sprint: a mini tutorial from a UX or tech writing
-expert</td>
+<td>Learning while you sprint: a mini tutorial from a UX, tech writing,
+or engineering expert</td>
 </tr>
 <tr>
 <td><strong>1pm</strong></td>
@@ -172,17 +172,17 @@ Realign our wish list; reform our working groups.</td>
 </tr>
 <tr>
 <td>4.30pm</td>
-<td>Mini tut 3 (repeated for timezone 2)<br>
+<td>Mini tut 7<br>
 <em>(topic coming soon)</em></td>
-<td>Learning while you sprint: a mini tutorial from a UX or tech writing
-expert</td>
+<td>Learning while you sprint: a mini tutorial from a UX, tech writing,
+or engineering expert</td>
 </tr>
 <tr>
 <td>4.45pm</td>
-<td>Mini tut 4 (repeated for timezone 2)<br>
+<td>Mini tut 8<br>
 <em>(topic coming soon)</em></td>
-<td>Learning while you sprint: a mini tutorial from a UX or tech writing
-expert</td>
+<td>Learning while you sprint: a mini tutorial from a UX, tech writing,
+or engineering expert</td>
 </tr>
 </tbody>
 </table>
