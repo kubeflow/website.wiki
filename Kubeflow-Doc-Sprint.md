@@ -14,7 +14,7 @@ Take a look at the day-by-day [agenda](/kubeflow/website/wiki/Agenda-for-Kubeflo
 
 ## Sign up
 
-Complete the [signup form](https://medium.com/r/?url=https%3A%2F%2Fforms.gle%2FgrPdJJb8PGa5EMhb7) to let us know you're interested.
+Complete the [signup form](https://forms.gle/grPdJJb8PGa5EMhb7) to let us know you're interested.
 
 In a doc sprint, every day is launch day. So join us at the inaugural Kubeflow Doc Sprint if you can!
 
