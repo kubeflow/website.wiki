@@ -5,24 +5,25 @@ Notes:
 
 +   All dates and times are in Pacific Time (PT).
 +   The year is **2019**. :relieved:
-+   We're repeating some sessions to cater for multiple time zones.
 +   You can write docs and code whenever you wish, during the days of the
     doc sprint! There's no need to stick to the time slots marked "Develop docs
-    and code". We'll count up the results of the doc sprint based on a globally
-    generous date range of July 10-12.
+    and code". 
++   We'll cater for multiple time zones when counting up the results of the doc
+    sprint, by making sure that we include PRs merged and bugs fixed within the
+    date range of July 10-12 everywhere in the world.
 
 # Summary of agenda
 
-+   Wednesday July 10: Welcome and docs/code development.
-+   Thursday July 11: Updates and docs/code development.
-+   Friday July 12: Docs/code development and sprint demos.
++   Wednesday July 10: Welcome; docs/code development; learning sessions.
++   Thursday July 11: Sprint updates; docs/code development; learning sessions.
++   Friday July 12: Docs/code development; sprint demos.
 
 # Wednesday, July 10
 
 <table>
 <thead>
 <tr>
-<td><strong>Time</strong></th>
+<td><strong>Time (PT)</strong></th>
 <td><strong>What's happening</strong></th>
 <td><strong>Comments</strong></th>
 </tr>
@@ -112,7 +113,7 @@ or engineering expert</td>
 <table>
 <thead>
 <tr>
-<th><strong>Time</strong></th>
+<th><strong>Time (PT)</strong></th>
 <th><strong>What's happening</strong></th>
 <th><strong>Comments</strong></th>
 </tr>
@@ -192,7 +193,7 @@ or engineering expert</td>
 <table>
 <thead>
 <tr>
-<th><strong>Time</strong></th>
+<th><strong>Time (PT)</strong></th>
 <th><strong>What's happening</strong></th>
 <th><strong>Comments</strong></th>
 </tr>
