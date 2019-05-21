@@ -16,3 +16,4 @@ These are the people taking part in the [Kubeflow Doc Sprint](/kubeflow/website/
 | Sina chavoshi      | Google       | Development of Kubeflow components and features |
 | joeliedtke         | Google       | Technical writing |
 | Alexey Volkov      | Google       | Development of Kubeflow components and features |
+| Harry Anthony      | InsideView   | Development of Kubeflow components and features |
