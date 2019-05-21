@@ -2,8 +2,6 @@ These are the people taking part in the [Kubeflow Doc Sprint](/kubeflow/website/
 
 :information_source: The form options for **area of interest** are: Development of Kubeflow components and features; Technical writing; User experience (UX) research or design; Product management; Other.
 
-:thought_balloon: Don't despair - more people coming soon!
-
 | Participant        | Organization | Area of interest |
 | -----------        | ------------ | ---------------- |
 | sarahmaddox        | Google       | Technical writing |
@@ -11,3 +9,10 @@ These are the people taking part in the [Kubeflow Doc Sprint](/kubeflow/website/
 | Jonathan G         | Red Hat      | Technical writing |
 | asood              | IBM          | Development of Kubeflow components and features |
 | Anagha             | soroco       | Technical writing |
+| Riley Bauer        | Google       | Development of Kubeflow components and features |
+| Michelle Casbon    | Google       | Development of Kubeflow components and features |
+| Maggie Lynn        | Google       | User experience (UX) research or design |
+| Kaito Ii           | Hewlett Packard Japan | Development of Kubeflow components and features |
+| Sina chavoshi      | Google       | Development of Kubeflow components and features |
+| joeliedtke         | Google       | Technical writing |
+| Alexey Volkov      | Google       | Development of Kubeflow components and features |
