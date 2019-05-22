@@ -17,3 +17,8 @@ These are the people taking part in the [Kubeflow Doc Sprint](/kubeflow/website/
 | joeliedtke         | Google       | Technical writing |
 | Alexey Volkov      | Google       | Development of Kubeflow components and features |
 | Harry Anthony      | InsideView   | Development of Kubeflow components and features |
+| masonlr            | The Alan Turing Institute | Development of Kubeflow components and features |
+| Maanav Dalal       | Microsoft    | Development of Kubeflow components and features |
+| mohonaahmed        | Microsoft    | User experience (UX) research or design |
+| Rebecca McFadden   | Microsoft    | Development of Kubeflow components and features |
+| Christa Carpentiere | Google      | Technical writing |
