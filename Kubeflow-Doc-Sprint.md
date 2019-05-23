@@ -32,7 +32,7 @@ See [how to update the Kubeflow docs](https://github.com/kubeflow/website/blob/m
 
 ## Learn while you sprint
 
-We’re planning some mini tutorials from UX researchers to help us shine up the way people experience Kubeflow. Technical writers will present tips on writing effectively. You’ll also be able to tap the knowledge of the members of the Kubeflow community who’ll be sprinting with you.
+We’re planning some mini talks from UX researchers to help us shine up the way people experience Kubeflow. Technical writers will present tips on writing effectively. You’ll also be able to tap the knowledge of the members of the Kubeflow community who’ll be sprinting with you. See the mini-talk overviews in <a href="https://docs.google.com/document/d/1dOWS8riLNjRKvrtiK-lDLD_CU9ugnQdfDfeSuwJAI8E/edit?usp=sharing">learning on the sprint</a>.
 
 ## Coming soon
 
