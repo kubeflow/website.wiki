@@ -36,9 +36,10 @@ Notes:
 </tr>
 <tr>
 <td>9.30am</td>
-<td>Welcome (timezone 1)<br>
-<em>(sarahmaddox, thealamkin, all) </em></td>
-<td>Introductions, sprinters' guide, agenda</td>
+<td>Welcome and sprint overviews (timezone 1)<br>
+<em>(thealamkin, sarahmaddox) </em></td>
+<td>Welcome; introduction to Kubeflow; sprinters' guide.
+See mini-talk overviews in <a href="https://docs.google.com/document/d/1dOWS8riLNjRKvrtiK-lDLD_CU9ugnQdfDfeSuwJAI8E/edit?usp=sharing">learning on the sprint</a>.</td>
 </tr>
 <tr>
 <td>10am</td>
@@ -57,17 +58,19 @@ Choose partners or working groups.</td>
 </tr>
 <tr>
 <td>12.30pm</td>
-<td>Mini tut 1<br>
+<td>Mini talk 1<br>
 <em>(topic coming soon)</em></td>
-<td>Learning while you sprint: a mini tutorial from a UX, tech writing,
-or engineering expert</td>
+<td>Learning while you sprint: a short talk from a UX, tech writing,
+or engineering expert.
+See mini-talk overviews in <a href="https://docs.google.com/document/d/1dOWS8riLNjRKvrtiK-lDLD_CU9ugnQdfDfeSuwJAI8E/edit?usp=sharing">learning on the sprint</a>.</td>
 </tr>
 <tr>
 <td>12.45pm</td>
-<td>Mini tut 2<br>
+<td>Mini talk 2<br>
 <em>(topic coming soon)</em></td>
-<td>Learning while you sprint: a mini tutorial from a UX, tech writing,
-or engineering expert</td>
+<td>Learning while you sprint: a short talk from a UX, tech writing,
+or engineering expert.
+See mini-talk overviews in <a href="https://docs.google.com/document/d/1dOWS8riLNjRKvrtiK-lDLD_CU9ugnQdfDfeSuwJAI8E/edit?usp=sharing">learning on the sprint</a>.</td>
 </tr>
 <tr>
 <td><strong>1pm</strong></td>
@@ -82,23 +85,26 @@ or engineering expert</td>
 </tr>
 <tr>
 <td>4pm</td>
-<td>Welcome (repeated for timezone 2)<br>
-<em>(sarahmaddox, thealamkin, all) </em></td>
-<td>Introductions, sprinters' guide, agenda</td>
+<td>Welcome and sprint overviews (repeated to allow for multiple timezones)<br>
+<em>(thealamkin, sarahmaddox) </em></td>
+<td>Welcome; introduction to Kubeflow; sprinters' guide.
+See mini-talk overviews in <a href="https://docs.google.com/document/d/1dOWS8riLNjRKvrtiK-lDLD_CU9ugnQdfDfeSuwJAI8E/edit?usp=sharing">learning on the sprint</a>.</td>
 </tr>
 <tr>
 <td>4.30pm</td>
-<td>Mini tut 3<br>
+<td>Mini talk 3<br>
 <em>(topic coming soon)</em></td>
-<td>Learning while you sprint: a mini tutorial from a UX, tech writing,
-or engineering expert</td>
+<td>Learning while you sprint: a short talk from a UX, tech writing,
+or engineering expert.
+See mini-talk overviews in <a href="https://docs.google.com/document/d/1dOWS8riLNjRKvrtiK-lDLD_CU9ugnQdfDfeSuwJAI8E/edit?usp=sharing">learning on the sprint</a>.</td>
 </tr>
 <tr>
 <td>4.45pm</td>
-<td>Mini tut 4<br>
+<td>Mini talk 4<br>
 <em>(topic coming soon)</em></td>
-<td>Learning while you sprint: a mini tutorial from a UX, tech writing,
-or engineering expert</td>
+<td>Learning while you sprint: a short talk from a UX, tech writing,
+or engineering expert.
+See mini-talk overviews in <a href="https://docs.google.com/document/d/1dOWS8riLNjRKvrtiK-lDLD_CU9ugnQdfDfeSuwJAI8E/edit?usp=sharing">learning on the sprint</a>.</td>
 </tr>
 <tr>
 <td>5pm-6pm</td>
@@ -140,17 +146,19 @@ Realign our wish list; reform our working groups.</td>
 </tr>
 <tr>
 <td>12.30pm</td>
-<td>Mini tut 5<br>
+<td>Mini talk 5<br>
 <em>(topic coming soon)</em></td>
-<td>Learning while you sprint: a mini tutorial from a UX, tech writing,
-or engineering expert</td>
+<td>Learning while you sprint: a short talk from a UX, tech writing,
+or engineering expert.
+See mini-talk overviews in <a href="https://docs.google.com/document/d/1dOWS8riLNjRKvrtiK-lDLD_CU9ugnQdfDfeSuwJAI8E/edit?usp=sharing">learning on the sprint</a>.</td>
 </tr>
 <tr>
 <td>12.45pm</td>
-<td>Mini tut 6<br>
+<td>Mini talk 6<br>
 <em>(topic coming soon)</em></td>
-<td>Learning while you sprint: a mini tutorial from a UX, tech writing,
-or engineering expert</td>
+<td>Learning while you sprint: a short talk from a UX, tech writing,
+or engineering expert.
+See mini-talk overviews in <a href="https://docs.google.com/document/d/1dOWS8riLNjRKvrtiK-lDLD_CU9ugnQdfDfeSuwJAI8E/edit?usp=sharing">learning on the sprint</a>.</td>
 </tr>
 <tr>
 <td><strong>1pm</strong></td>
@@ -173,17 +181,19 @@ Realign our wish list; reform our working groups.</td>
 </tr>
 <tr>
 <td>4.30pm</td>
-<td>Mini tut 7<br>
+<td>Mini talk 7<br>
 <em>(topic coming soon)</em></td>
-<td>Learning while you sprint: a mini tutorial from a UX, tech writing,
-or engineering expert</td>
+<td>Learning while you sprint: a short talk from a UX, tech writing,
+or engineering expert.
+See mini-talk overviews in <a href="https://docs.google.com/document/d/1dOWS8riLNjRKvrtiK-lDLD_CU9ugnQdfDfeSuwJAI8E/edit?usp=sharing">learning on the sprint</a>.</td>
 </tr>
 <tr>
 <td>4.45pm</td>
-<td>Mini tut 8<br>
+<td>Mini talk 8<br>
 <em>(topic coming soon)</em></td>
-<td>Learning while you sprint: a mini tutorial from a UX, tech writing,
-or engineering expert</td>
+<td>Learning while you sprint: a short talk from a UX, tech writing,
+or engineering expert.
+See mini-talk overviews in <a href="https://docs.google.com/document/d/1dOWS8riLNjRKvrtiK-lDLD_CU9ugnQdfDfeSuwJAI8E/edit?usp=sharing">learning on the sprint</a>.</td>
 </tr>
 </tbody>
 </table>
