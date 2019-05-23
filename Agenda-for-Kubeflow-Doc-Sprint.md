@@ -248,7 +248,7 @@ Describe further work required.</td>
 </tr>
 <tr>
 <td>4.30pm</td>
-<td>Close of Kubeflow Doc Sprint in Seattle/Kirkland</td>
+<td>Close of Kubeflow Doc Sprint in Kirkland</td>
 <td></td>
 </tr>
 </tbody>
