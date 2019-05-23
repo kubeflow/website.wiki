@@ -2,7 +2,7 @@
 
 We're holding a Kubeflow doc sprint. That's like a hackathon for docs. Over the
 course of three days, we'll develop tutorials and fix documentation bugs. You
-can join us at the Google office in Seattle, or work remotely from anywhere.
+can join us at the Google office in Kirkland, or work remotely from anywhere.
 
 ## Details
 
