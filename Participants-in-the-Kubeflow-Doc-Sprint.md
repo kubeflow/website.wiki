@@ -22,3 +22,4 @@ These are the people taking part in the [Kubeflow Doc Sprint](/kubeflow/website/
 | mohonaahmed        | Microsoft    | User experience (UX) research or design |
 | Rebecca McFadden   | Microsoft    | Development of Kubeflow components and features |
 | Christa Carpentiere | Google      | Technical writing |
+| Katie O'Leary       | Google      | User experience (UX) research or design |
