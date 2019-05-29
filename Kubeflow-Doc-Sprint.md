@@ -28,7 +28,7 @@ Here's our tutorial wish list: [bit.ly/2G4KjCK](https://bit.ly/2G4KjCK) - let's 
 
 ## Sprinter's guide
 
-See [how to update the Kubeflow docs](https://github.com/kubeflow/website/blob/master/README.md).
+Read the [doc sprinter's guide](/kubeflow/website/wiki/Sprinter's-Guide).
 
 ## Learn while you sprint
 
@@ -37,5 +37,4 @@ We’re planning some mini talks from UX researchers to help us shine up the way
 ## Coming soon
 
 +   Bug hot list
-+   More in the sprinter's guide, including contacts, hot lists, etc.
 +   Tutorial template
