@@ -23,3 +23,7 @@ These are the people taking part in the [Kubeflow Doc Sprint](/kubeflow/website/
 | Rebecca McFadden   | Microsoft    | Development of Kubeflow components and features |
 | Christa Carpentiere | Google      | Technical writing |
 | Katie O'Leary       | Google      | User experience (UX) research or design |
+| MDez                | Securitas Security Services | Technical writing |
+| Zane Durante        | Google      | Development of Kubeflow components and features |
+| Michal Brys         | OpenX       | Development of Kubeflow components and features |
+| Daniel Sanche       | Google      | Development of Kubeflow components and features |
