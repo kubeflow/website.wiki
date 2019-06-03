@@ -42,5 +42,4 @@ We’re planning some mini talks from UX researchers to help us shine up the way
 
 ## Coming soon
 
-+   Bug hot list
 +   Tutorial template
