@@ -80,20 +80,19 @@ If not, you can do it during the sprint:
     run the code cells and see the results displayed on the page. If you have
     edit rights to the page, you can also update the text and code cells.
 
-## What to work on and how to update the docs
+## What to work on
 
-Here are guidelines about what you'll work on during the doc sprint:
+You'll build new tutorials and/or fix bugs during the doc sprint:
 
-+   We're compiling a set of doc requirements to work on (we'll combine
-    these into a GitHub project board when we get closer to the date of the sprint):
+* **The [doc-sprint Kanban board](https://github.com/orgs/kubeflow/projects/21?fullscreen=true)** includes issues tagged with the label [doc-sprint](https://github.com/kubeflow/website/labels/doc-sprint). The board also includes some *note cards* that haven't yet been analysed to produce individual issues. We'll do that analysis and discussion during the sprint, or you can feel free to start earlier too.
 
-    +   The [tutorial wish list](https://bit.ly/2G4KjCK) is a
-        work-in-progress plan for the new docs we want to create. The Kubeflow
-        community is refining and adding to the list in the leadup to the sprint.
-    +   Any of the [existing doc
-        bugs](https://github.com/kubeflow/website/issues) are up for grabs. As
-        we get closer to the date of the sprint, we'll label some bugs that are
-        especially suited for tackling during the sprint.
+* **The [tutorial wish list (spreadsheet)](https://bit.ly/2G4KjCK)** is a discussion doc from which many of the above issues are drawn. 
+
+Please do add issues or spreadsheet entries in the leadup to the doc sprint. We'll discuss the resulting doc tasks before and during the doc sprint.
+
+## How to update the docs
+
+Here are some useful guides to updating the docs:
 
 +   The Kubeflow website README has a
     [guide to updating the docs](https://github.com/kubeflow/website/blob/master/README.md),
