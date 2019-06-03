@@ -4,13 +4,13 @@ This page gives details of the focus areas and goals for the
 ## Focus areas
 
 We'll refine our goals together in the
-[tutorial wishlist](https://docs.google.com/spreadsheets/d/1dIUt1PTyDLfU9zya98nxm7UZtlel6dNVq5jy2_1OeZo/edit#gid=0)
+[doc-sprint Kanban board](https://github.com/orgs/kubeflow/projects/21?fullscreen=true)
 before and during the sprint.
 
 The primary goals of the doc sprint are:
 
 +   **Create getting-started guides** for specific platforms. Our wish
-    list already includes Microsoft Azure, OpenShift, and IBM Cloud Private.
+    list already includes Microsoft Azure and OpenShift.
     Add your requests to the wishlist.
 +   **Build end-to-end tutorials for top use cases**: Kubeflow on prem,
     Kubeflow across hybrid environments, pipelines, and more. Add your ideas to
@@ -20,8 +20,7 @@ The primary goals of the doc sprint are:
     hyperparameter tuning, etc. We hope that, by bringing many of the community
     members together to focus on the docs, we'll have those experts on tap!
     authentication, storage, pipelines, Kubeflow on prem, etc.
-+   **Fix bugs.** We'll create a hot list of bugs that are spoiling people's
-    experience of Kubeflow. If you spot a bug in the docs, [log an issue
++   **Fix bugs.** We're creating a hot list of [bugs to fix during the doc sprint](https://github.com/kubeflow/website/issues?label%3Adoc-sprint). If you spot a bug in the docs, [log an issue
     now](https://github.com/kubeflow/website/issues)! Include a comment that
     you think this is a good candidate for the doc sprint.
 
