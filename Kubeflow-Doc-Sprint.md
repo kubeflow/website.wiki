@@ -4,7 +4,7 @@ We're holding a Kubeflow doc sprint. That's like a hackathon for docs. Over the
 course of three days, we'll develop tutorials and fix documentation bugs. You
 can join us at the Google office in Kirkland, or work remotely from anywhere.
 
-## Details
+## Date, place, and agenda
 
 When: **July 10-12, 2019** (three days, Wednesday to Friday). <br>
 Where: **Google's offices in [Kirkland, WA](https://goo.gl/maps/LhHLquyvaCpjmRqr9)** (across the lake from Seattle) and **online** (from your computer, anywhere).<br>
@@ -14,7 +14,7 @@ Take a look at the day-by-day [agenda](/kubeflow/website/wiki/Agenda-for-Kubeflo
 
 ## Sign up
 
-Complete the [signup form](https://forms.gle/grPdJJb8PGa5EMhb7) to let us know you're interested.
+Complete the [registration form](https://forms.gle/grPdJJb8PGa5EMhb7) to let us know you're interested.
 
 In a doc sprint, every day is launch day. So join us at the inaugural Kubeflow Doc Sprint if you can!
 
@@ -24,7 +24,13 @@ In a doc sprint, every day is launch day. So join us at the inaugural Kubeflow D
 
 ## Define what we want to achieve
 
-Here's our tutorial wish list: [bit.ly/2G4KjCK](https://bit.ly/2G4KjCK) - let's refine it and add to it.
+We'll build new tutorials and fix bugs during the doc sprint.
+
+* **The [doc-sprint Kanban board](https://github.com/orgs/kubeflow/projects/21?fullscreen=true)** includes issues tagged with the label [doc-sprint](https://github.com/kubeflow/website/labels/doc-sprint). The board also includes some *note cards* that haven't yet been analysed to produce individual issues. We'll do that analysis and discussion during the sprint, or you can feel free to start earlier too.
+
+* **The [tutorial wish list (spreadsheet)](https://bit.ly/2G4KjCK)** is a discussion doc from which many of the above issues are drawn. 
+
+Please do add issues or spreadsheet entries at any time. We'll discuss the resulting doc tasks before and during the doc sprint.
 
 ## Sprinter's guide
 
