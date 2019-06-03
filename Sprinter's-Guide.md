@@ -90,6 +90,8 @@ You'll build new tutorials and/or fix bugs during the doc sprint:
 
 Please do add issues or spreadsheet entries in the leadup to the doc sprint. We'll discuss the resulting doc tasks before and during the doc sprint.
 
+For a more philosophical overview of what to work on, see the [focus areas and goals](/kubeflow/website/wiki/Focus-areas-and-goals) of the doc sprint.
+
 ## How to update the docs
 
 Here are some useful guides to updating the docs:
