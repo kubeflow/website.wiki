@@ -3,7 +3,7 @@ Welcome to the agenda (schedule) for the
 
 Notes:
 
-+   All dates and times are in Pacific Time (PT).
++   All dates and times are in Pacific Time (PT) but we welcome people in all time zones.
 +   The year is **2019**. :relieved:
 +   You can write docs and code whenever you wish, during the days of the
     doc sprint! There's no need to stick to the time slots marked "Develop docs
@@ -43,16 +43,15 @@ See mini-talk overviews in <a href="https://docs.google.com/document/d/1dOWS8riL
 </tr>
 <tr>
 <td>10am</td>
-<td>Wish list and task assignment<br>
+<td>Kanban board and task assignment<br>
 <em>(all, led by sarahmaddox) </em></td>
-<td>Refine and add to our wish list of tutorials. <br>
-Examine our bug hot list. Choose who does what, for those tasks not
-already assigned.<br>
+<td>Refine and add to our wish list of tutorials and bug fixes in the <a href="https://github.com/orgs/kubeflow/projects/21?fullscreen=true">doc-sprint Kanban board</a>. <br>
+Choose who does what, for those tasks not already assigned.<br>
 Choose partners or working groups.</td>
 </tr>
 <tr>
 <td>10.30am</td>
-<td>Develop docs and code - setup, get ready, go<br>
+<td>Develop docs and code - set up, get ready, go<br>
 <em>(all)</em></td>
 <td></td>
 </tr>
@@ -88,7 +87,9 @@ See mini-talk overviews in <a href="https://docs.google.com/document/d/1dOWS8riL
 <td>Welcome and sprint overviews (repeated to allow for multiple timezones)<br>
 <em>(thealamkin, sarahmaddox) </em></td>
 <td>Welcome; introduction to Kubeflow; sprinters' guide.
-See mini-talk overviews in <a href="https://docs.google.com/document/d/1dOWS8riLNjRKvrtiK-lDLD_CU9ugnQdfDfeSuwJAI8E/edit?usp=sharing">learning on the sprint</a>.</td>
+See mini-talk overviews in <a href="https://docs.google.com/document/d/1dOWS8riLNjRKvrtiK-lDLD_CU9ugnQdfDfeSuwJAI8E/edit?usp=sharing">learning on the sprint</a>.
+<br>A quick look at the <a href="https://github.com/orgs/kubeflow/projects/21?fullscreen=true">doc-sprint Kanban board</a>.
+</td>
 </tr>
 <tr>
 <td>4.30pm</td>
@@ -136,7 +137,7 @@ See mini-talk overviews in <a href="https://docs.google.com/document/d/1dOWS8riL
 <em>(sarahmaddox, all) </em></td>
 <td>What we're working on, blockers, asks for help, bugs fixed.<br>
 <br>
-Realign our wish list; reform our working groups.</td>
+Review the <a href="https://github.com/orgs/kubeflow/projects/21?fullscreen=true">doc-sprint Kanban board</a> and refactor our working groups.</td>
 </tr>
 <tr>
 <td>10.30am</td>
@@ -177,7 +178,7 @@ See mini-talk overviews in <a href="https://docs.google.com/document/d/1dOWS8riL
 <em>(sarahmaddox, all) </em></td>
 <td>What we're working on, blockers, asks for help, bugs fixed.<br>
 <br>
-Realign our wish list; reform our working groups.</td>
+Review the <a href="https://github.com/orgs/kubeflow/projects/21?fullscreen=true">doc-sprint Kanban board</a> and refactor our working groups.</td>
 </tr>
 <tr>
 <td>4.30pm</td>
@@ -220,7 +221,7 @@ See mini-talk overviews in <a href="https://docs.google.com/document/d/1dOWS8riL
 <em>(sarahmaddox, all) </em></td>
 <td>What we're working on, blockers, asks for help, bugs fixed.<br>
 <br>
-Realign our wish list; reform our working groups.</td>
+Review the <a href="https://github.com/orgs/kubeflow/projects/21?fullscreen=true">doc-sprint Kanban board</a> and refactor our working groups.</td>
 </tr>
 <tr>
 <td>10.30am</td>
