@@ -27,3 +27,7 @@ These are the people taking part in the [Kubeflow Doc Sprint](/kubeflow/website/
 | Zane Durante        | Google      | Development of Kubeflow components and features |
 | Michal Brys         | OpenX       | Development of Kubeflow components and features |
 | Daniel Sanche       | Google      | Development of Kubeflow components and features |
+| thedriftofwords     | Google      | Technical writing |
+| Torry Yang          | Google      | Development of Kubeflow components and features |
+| Aaron Dietz         | Google      | Technical writing |
+| Kam Kasravi         | Intel Corp  | Development of Kubeflow components and features |
