@@ -7,7 +7,7 @@ can join us at the Google office in Kirkland, or work remotely from anywhere.
 ## Date, place, and agenda
 
 When: **July 10-12, 2019** (three days, Wednesday to Friday). <br>
-Where: **Google's offices in [Kirkland, WA](https://goo.gl/maps/LhHLquyvaCpjmRqr9)** (across the lake from Seattle) and **online** (from your computer, anywhere).<br>
+Where: **Google's offices in [Kirkland, WA](https://goo.gl/maps/GnJgiKFLsVjuThig8)** (across the lake from Seattle) and **online** (from your computer, anywhere).<br>
 Who: **You!** Kubeflow community, engineers, tech writers, product managers, UX researchers, designers, ...
 
 Take a look at the day-by-day [agenda](/kubeflow/website/wiki/Agenda-for-Kubeflow-Doc-Sprint).
