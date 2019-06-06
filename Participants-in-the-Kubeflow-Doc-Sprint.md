@@ -32,3 +32,4 @@ These are the people taking part in the [Kubeflow Doc Sprint](/kubeflow/website/
 | Aaron Dietz         | Google      | Technical writing |
 | Kam Kasravi         | Intel Corp  | Development of Kubeflow components and features |
 | Igor Mameshin       | Agile Stacks | Development and product management |
+| Yufeng Guo          | Google      | Developer Experience |
