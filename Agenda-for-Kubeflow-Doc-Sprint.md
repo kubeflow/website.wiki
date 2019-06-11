@@ -58,7 +58,7 @@ Choose partners or working groups.</td>
 <tr>
 <td>12.30pm</td>
 <td>Mini talk 1<br>
-<em>(topic coming soon)</em></td>
+<em><b>A short guide to writing well</b>, by The Other Dave</em></td>
 <td>Learning while you sprint: a short talk from a UX, tech writing,
 or engineering expert.
 See mini-talk overviews in <a href="https://docs.google.com/document/d/1dOWS8riLNjRKvrtiK-lDLD_CU9ugnQdfDfeSuwJAI8E/edit?usp=sharing">learning on the sprint</a>.</td>
@@ -66,7 +66,7 @@ See mini-talk overviews in <a href="https://docs.google.com/document/d/1dOWS8riL
 <tr>
 <td>12.45pm</td>
 <td>Mini talk 2<br>
-<em>(topic coming soon)</em></td>
+<em><b>What’s wrong with the passive voice?</b> by Christa Carpentiere</em></td>
 <td>Learning while you sprint: a short talk from a UX, tech writing,
 or engineering expert.
 See mini-talk overviews in <a href="https://docs.google.com/document/d/1dOWS8riLNjRKvrtiK-lDLD_CU9ugnQdfDfeSuwJAI8E/edit?usp=sharing">learning on the sprint</a>.</td>
@@ -94,15 +94,16 @@ See mini-talk overviews in <a href="https://docs.google.com/document/d/1dOWS8riL
 <tr>
 <td>4.30pm</td>
 <td>Mini talk 3<br>
-<em>(topic coming soon)</em></td>
+<em><b>The perfect use case for a pipeline</b>, by Alexey Volkov</em></td>
 <td>Learning while you sprint: a short talk from a UX, tech writing,
 or engineering expert.
 See mini-talk overviews in <a href="https://docs.google.com/document/d/1dOWS8riLNjRKvrtiK-lDLD_CU9ugnQdfDfeSuwJAI8E/edit?usp=sharing">learning on the sprint</a>.</td>
 </tr>
+
 <tr>
 <td>4.45pm</td>
 <td>Mini talk 4<br>
-<em>(topic coming soon)</em></td>
+<em>(open slot for a talk)</em></td>
 <td>Learning while you sprint: a short talk from a UX, tech writing,
 or engineering expert.
 See mini-talk overviews in <a href="https://docs.google.com/document/d/1dOWS8riLNjRKvrtiK-lDLD_CU9ugnQdfDfeSuwJAI8E/edit?usp=sharing">learning on the sprint</a>.</td>
@@ -148,7 +149,7 @@ Review the <a href="https://github.com/orgs/kubeflow/projects/21?fullscreen=true
 <tr>
 <td>12.30pm</td>
 <td>Mini talk 5<br>
-<em>(topic coming soon)</em></td>
+<em><b>UX best practice</b>, by Maggie Lynn</em></td>
 <td>Learning while you sprint: a short talk from a UX, tech writing,
 or engineering expert.
 See mini-talk overviews in <a href="https://docs.google.com/document/d/1dOWS8riLNjRKvrtiK-lDLD_CU9ugnQdfDfeSuwJAI8E/edit?usp=sharing">learning on the sprint</a>.</td>
@@ -156,7 +157,7 @@ See mini-talk overviews in <a href="https://docs.google.com/document/d/1dOWS8riL
 <tr>
 <td>12.45pm</td>
 <td>Mini talk 6<br>
-<em>(topic coming soon)</em></td>
+<em><b>How to address the reader</b>, by joeliedtke</em></td>
 <td>Learning while you sprint: a short talk from a UX, tech writing,
 or engineering expert.
 See mini-talk overviews in <a href="https://docs.google.com/document/d/1dOWS8riLNjRKvrtiK-lDLD_CU9ugnQdfDfeSuwJAI8E/edit?usp=sharing">learning on the sprint</a>.</td>
@@ -183,7 +184,7 @@ Review the <a href="https://github.com/orgs/kubeflow/projects/21?fullscreen=true
 <tr>
 <td>4.30pm</td>
 <td>Mini talk 7<br>
-<em>(topic coming soon)</em></td>
+<em><b>UX best practice</b>, by Katie O'Leary</em></td>
 <td>Learning while you sprint: a short talk from a UX, tech writing,
 or engineering expert.
 See mini-talk overviews in <a href="https://docs.google.com/document/d/1dOWS8riLNjRKvrtiK-lDLD_CU9ugnQdfDfeSuwJAI8E/edit?usp=sharing">learning on the sprint</a>.</td>
@@ -191,7 +192,7 @@ See mini-talk overviews in <a href="https://docs.google.com/document/d/1dOWS8riL
 <tr>
 <td>4.45pm</td>
 <td>Mini talk 8<br>
-<em>(topic coming soon)</em></td>
+<em>(open slot for a talk)</em></td>
 <td>Learning while you sprint: a short talk from a UX, tech writing,
 or engineering expert.
 See mini-talk overviews in <a href="https://docs.google.com/document/d/1dOWS8riLNjRKvrtiK-lDLD_CU9ugnQdfDfeSuwJAI8E/edit?usp=sharing">learning on the sprint</a>.</td>
