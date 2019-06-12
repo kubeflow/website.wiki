@@ -103,7 +103,7 @@ See mini-talk overviews in <a href="https://docs.google.com/document/d/1dOWS8riL
 <tr>
 <td>4.45pm</td>
 <td>Mini talk 4<br>
-<em>(open slot for a talk)</em></td>
+<em><b>Experiencing Kubeflow as a new user</b>, by Maanav Dalal, Rebecca McFadden, and Mohona Ahmed</em></td>
 <td>Learning while you sprint: a short talk from a UX, tech writing,
 or engineering expert.
 See mini-talk overviews in <a href="https://docs.google.com/document/d/1dOWS8riLNjRKvrtiK-lDLD_CU9ugnQdfDfeSuwJAI8E/edit?usp=sharing">learning on the sprint</a>.</td>
