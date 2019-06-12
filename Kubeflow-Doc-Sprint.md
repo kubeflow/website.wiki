@@ -4,11 +4,22 @@ We're holding a Kubeflow doc sprint. That's like a hackathon for docs. Over the
 course of three days, we'll develop tutorials and fix documentation bugs. You
 can join us at the Google office in Kirkland, or work remotely from anywhere.
 
-## Date, place, and agenda
+## Date and place
 
 When: **July 10-12, 2019** (three days, Wednesday to Friday). <br>
-Where: **Google's offices in [Kirkland, WA](https://goo.gl/maps/GnJgiKFLsVjuThig8)** (across the lake from Seattle) and **online** (from your computer, anywhere).<br>
+Where: **Google's offices in [Kirkland, WA](https://goo.gl/maps/CoNaeGYSK9oJZiMX8)** (across the lake from Seattle) and **online** (from your computer, anywhere).<br>
 Who: **You!** Kubeflow community, engineers, tech writers, product managers, UX researchers, designers, ...
+
+**Getting there:** 
+
+* It's best to travel via *rideshare or public transport*. Parking on site is very limited.
+* Sign in at Google reception in [building A](https://goo.gl/maps/CoNaeGYSK9oJZiMX8) then wait for someone to escort you to building D.
+
+## Agenda
+
++   Wednesday July 10: Welcome; docs/code development; learning sessions.
++   Thursday July 11: Sprint updates; docs/code development; learning sessions.
++   Friday July 12: Docs/code development; sprint demos.
 
 Take a look at the day-by-day [agenda](/kubeflow/website/wiki/Agenda-for-Kubeflow-Doc-Sprint).
 
