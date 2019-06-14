@@ -108,6 +108,12 @@ Here are some useful guides to updating the docs:
     +   A "quick guide to working with a GitHub repo", for people who
         don't use git or GitHub often.
 
++   Templates:
+
+    + [Basic template for a doc page](/kubeflow/website/wiki/Basic-template-for-a-doc-page)
+
+    + [Template for a tutorial](/kubeflow/website/wiki/Template-for-a-tutorial)
+
 +   For further information about the GitHub workflow, refer to the
     [GitHub guide to pull requests](https://help.github.com/en/articles/creating-a-pull-request)
     or ask a co-sprinter at the Kubeflow Doc Sprint.
