@@ -10,7 +10,9 @@ When: **July 10-12, 2019** (three days, Wednesday to Friday). <br>
 Where: **Google's offices in [Kirkland, WA](https://goo.gl/maps/CoNaeGYSK9oJZiMX8)** (across the lake from Seattle) and **online** (from your computer, anywhere).<br>
 Who: **You!** Kubeflow community, engineers, tech writers, product managers, UX researchers, designers, ...
 
-**Getting there:** 
+**Getting to the Google Kirkland office:** 
+
+Address: 777 6th St South, Kirkland, WA 98033, USA
 
 * It's best to travel via *rideshare or public transport*. Parking on site is very limited.
 * Sign in at Google reception in [building A](https://goo.gl/maps/CoNaeGYSK9oJZiMX8) then wait for someone to escort you to building D.
