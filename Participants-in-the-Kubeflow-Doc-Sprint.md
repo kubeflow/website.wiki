@@ -38,3 +38,4 @@ These are the people taking part in the [Kubeflow Doc Sprint](/kubeflow/website/
 | Shreyas Byndoor     | JP Morgan Chase | Development of Kubeflow components and features |
 | Gonzalo Gasca Meza  | Google      | Development of Kubeflow components and features |
 | The Other David     | Google      | Technical writing |
+| Krishna Durai       | Cisco       | Technical writing |
