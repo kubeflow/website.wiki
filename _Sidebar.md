@@ -6,6 +6,10 @@
 
     * [Sprinter's guide](/kubeflow/website/wiki/Sprinter's-Guide)
 
+        * [Basic template for a doc page](/kubeflow/website/wiki/Basic-template-for-a-doc-page)
+
+        * [Template for a tutorial](/kubeflow/website/wiki/Template-for-a-tutorial)
+
     * [Focus areas and goals](/kubeflow/website/wiki/Focus-areas-and-goals)
 
     * [Participants](/kubeflow/website/wiki/Participants-in-the-Kubeflow-Doc-Sprint)
