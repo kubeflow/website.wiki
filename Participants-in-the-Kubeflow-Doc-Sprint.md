@@ -40,3 +40,4 @@ These are the people taking part in the [Kubeflow Doc Sprint](/kubeflow/website/
 | The Other David     | Google      | Technical writing |
 | Krishna Durai       | Cisco       | Technical writing |
 | igodfried           | AIStream    | Development of Kubeflow components and features |
+| Rajesh Chawla       | TRCS        | Development of Kubeflow components and features |
