@@ -41,3 +41,8 @@ These are the people taking part in the [Kubeflow Doc Sprint](/kubeflow/website/
 | Krishna Durai       | Cisco       | Technical writing |
 | igodfried           | AIStream    | Development of Kubeflow components and features |
 | Rajesh Chawla       | TRCS        | Development of Kubeflow components and features |
+| August Gress        | JP Morgan Chase | Development of Kubeflow components and features |
+| Derek Ferguson      | JP Morgan Chase | Development of Kubeflow components and features |
+| Rongzi Herbert Wang | JP Morgan Chase | Development of Kubeflow components and features |
+| jiaminzx            | JP Morgan Chase | Development of Kubeflow components and features |
+| Sheev Modi          | JP Morgan Chase | Development of Kubeflow components and features |
