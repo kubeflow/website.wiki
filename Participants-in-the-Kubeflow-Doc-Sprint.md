@@ -46,3 +46,6 @@ These are the people taking part in the [Kubeflow Doc Sprint](/kubeflow/website/
 | Rongzi Herbert Wang | JP Morgan Chase | Development of Kubeflow components and features |
 | jiaminzx            | JP Morgan Chase | Development of Kubeflow components and features |
 | Sheev Modi          | JP Morgan Chase | Development of Kubeflow components and features |
+| Jessie Zhu          | Google      | Development of Kubeflow components and features |
+| Abhishek Gupta      | Google      | Development of Kubeflow components and features |
+| Lun-Kai Hsu         | Google      | Development of Kubeflow components and features |
