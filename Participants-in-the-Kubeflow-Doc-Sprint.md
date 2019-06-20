@@ -6,7 +6,6 @@ These are the people taking part in the [Kubeflow Doc Sprint](/kubeflow/website/
 | -----------        | ------------ | ---------------- |
 | sarahmaddox        | Google       | Technical writing |
 | Carmine Rimi       | Canonical    | All of the above, but Product Management and Tech Writing in particular. |
-| Jonathan G         | Red Hat      | Technical writing |
 | asood              | IBM          | Development of Kubeflow components and features |
 | Anagha             | soroco       | Technical writing |
 | Riley Bauer        | Google       | Development of Kubeflow components and features |
