@@ -49,3 +49,4 @@ These are the people taking part in the [Kubeflow Doc Sprint](/kubeflow/website/
 | Abhishek Gupta      | Google      | Development of Kubeflow components and features |
 | Lun-Kai Hsu         | Google      | Development of Kubeflow components and features |
 | Pavel Dournov       | Google      | Development of Kubeflow components and features |
+| Michele Mastrogiovanni | Konica Minolta | Technical writing |
