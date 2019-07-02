@@ -54,3 +54,5 @@ These are the people taking part in the [Kubeflow Doc Sprint](/kubeflow/website/
 | zhilingc            | Go-Jek      | Development of Kubeflow components and features |
 | Kelvin D. Meeks     | International Technology Ventures, Inc. | Technical writing |
 | Parvathy Jayaprakash | Insight AI | DL Project Implementation |
+| Sascha Heyer        | TWT Business Solutions | Development of examples |
+| Jeremy Lewi         | Google | Development of Kubeflow components and features |
