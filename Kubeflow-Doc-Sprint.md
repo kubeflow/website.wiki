@@ -25,17 +25,17 @@ Address: 777 6th St South, Kirkland, WA 98033, USA
 
 Take a look at the day-by-day [agenda](/kubeflow/website/wiki/Agenda-for-Kubeflow-Doc-Sprint).
 
-## Sign up
+## Signup
 
 Complete the [registration form](https://forms.gle/grPdJJb8PGa5EMhb7) to let us know you're interested.
 
 In a doc sprint, every day is launch day. So join us at the inaugural Kubeflow Doc Sprint if you can!
 
-## Spread the word
+## Spreading the word
 
 [Tweet #KubeflowDocSprint](http://twitter.com/?status=Build%20code%20samples%20and%20tutorials%20at%20the%20Kubeflow%20Doc%20Sprint%20%23KubeflowDocSprint%20https://github.com/kubeflow/website/wiki/Kubeflow-Doc-Sprint).
 
-## Define what we want to achieve
+## Defining what we want to achieve
 
 We'll build new tutorials and fix bugs during the doc sprint.
 
@@ -49,10 +49,17 @@ Please do add issues or spreadsheet entries at any time. We'll discuss the resul
 
 Read the [doc sprinter's guide](/kubeflow/website/wiki/Sprinter's-Guide).
 
-## Learn while you sprint
+## Learning while you sprint
 
 We’re planning some mini talks from UX researchers to help us shine up the way people experience Kubeflow. Technical writers will present tips on writing effectively. You’ll also be able to tap the knowledge of the members of the Kubeflow community who’ll be sprinting with you. See the mini-talk overviews in <a href="https://docs.google.com/document/d/1dOWS8riLNjRKvrtiK-lDLD_CU9ugnQdfDfeSuwJAI8E/edit?usp=sharing">learning on the sprint</a>.
 
-## Coming soon
+## Talking to each other
 
-+   Tutorial template
+* Live in the room and over video conference
+* In Kubeflow Slack: **#doc-sprint**
+* Comments on issues and PRs
+
+Remember:
+
+* Include remote participants
+* Be aware of multiple time zones
