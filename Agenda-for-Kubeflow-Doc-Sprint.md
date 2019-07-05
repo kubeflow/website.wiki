@@ -36,10 +36,16 @@ Notes:
 </tr>
 <tr>
 <td>9.30am</td>
-<td>Welcome and sprint overviews (timezone 1)<br>
-<em>(thealamkin, sarahmaddox) </em></td>
-<td>Welcome; introduction to Kubeflow; sprinters' guide.
+<td>Welcome and Kubeflow overview (timezone 1)<br>
+<em>(thealamkin)</em></td>
+<td>Welcome and introduction to Kubeflow.
 See mini-talk overviews in <a href="https://docs.google.com/document/d/1dOWS8riLNjRKvrtiK-lDLD_CU9ugnQdfDfeSuwJAI8E/edit?usp=sharing">learning on the sprint</a>.</td>
+</tr>
+<tr>
+<td>9.15am</td>
+<td>Sprint introductions (timezone 1)<br>
+<em>(sarahmaddox)</em></td>
+<td>See deck: <a href="https://docs.google.com/presentation/d/1Bi0iFCRrTIa8g9w70TYVoVtSZU2Dw7Q3LAFVt7judrQ/edit?usp=sharing">Sprint kickoff and Kanban</a>.</td>
 </tr>
 <tr>
 <td>10am</td>
@@ -84,12 +90,16 @@ See mini-talk overviews in <a href="https://docs.google.com/document/d/1dOWS8riL
 </tr>
 <tr>
 <td>4pm</td>
-<td>Welcome and sprint overviews (repeated to allow for multiple timezones)<br>
-<em>(thealamkin, sarahmaddox) </em></td>
-<td>Welcome; introduction to Kubeflow; sprinters' guide.
-See mini-talk overviews in <a href="https://docs.google.com/document/d/1dOWS8riLNjRKvrtiK-lDLD_CU9ugnQdfDfeSuwJAI8E/edit?usp=sharing">learning on the sprint</a>.
-<br>A quick look at the <a href="https://github.com/orgs/kubeflow/projects/21?fullscreen=true">doc-sprint Kanban board</a>.
-</td>
+<td>Welcome and Kubeflow overview (repeated to allow for multiple timezones)<br>
+<em>(thealamkin)</em></td>
+<td>Welcome and introduction to Kubeflow.
+See mini-talk overviews in <a href="https://docs.google.com/document/d/1dOWS8riLNjRKvrtiK-lDLD_CU9ugnQdfDfeSuwJAI8E/edit?usp=sharing">learning on the sprint</a>.</td>
+</tr>
+<tr>
+<td>4.14pm</td>
+<td>Sprint introductions and a quick look at the doc sprint Kanban board<br>
+<em>(sarahmaddox)</em></td>
+<td>See deck: <a href="https://docs.google.com/presentation/d/1Bi0iFCRrTIa8g9w70TYVoVtSZU2Dw7Q3LAFVt7judrQ/edit?usp=sharing">Sprint kickoff and Kanban</a>.</td>
 </tr>
 
 <tr>
