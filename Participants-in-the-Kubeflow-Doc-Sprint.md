@@ -1,4 +1,4 @@
-These are the people taking part in the [Kubeflow Doc Sprint](/kubeflow/website/wiki/Kubeflow-Doc-Sprint). They may be participating on site, or online, or a mixture of the two.
+These are the people taking part in the [Kubeflow Doc Sprint](/kubeflow/website/wiki/Kubeflow-Doc-Sprint). They may be participating on site, or online, or a mixture of the two. In addition to the people listed below, we have a few participants who elected not to be listed here.
 
 :information_source: The form options for **area of interest** are: Development of Kubeflow components and features; Technical writing; User experience (UX) research or design; Product management; Other.
 
@@ -56,3 +56,5 @@ These are the people taking part in the [Kubeflow Doc Sprint](/kubeflow/website/
 | Parvathy Jayaprakash | Insight AI | DL Project Implementation |
 | Sascha Heyer        | TWT Business Solutions | Development of examples |
 | Jeremy Lewi         | Google | Development of Kubeflow components and features |
+| Fabien Da Silva     | Atos/Worldline | All above, but especially interested in improving my technical knowledge of KF and technical writing |
+| pdmack              | Red Hat Inc. | OpenShift-specific notes |
