@@ -72,7 +72,7 @@ See mini-talk overviews in <a href="https://docs.google.com/document/d/1dOWS8riL
 <tr>
 <td>12.45pm</td>
 <td>Mini talk 2<br>
-<em><b>What’s wrong with the passive voice?</b> by Christa Carpentiere</em></td>
+<em><b>Passive resistance</b> by Christa Carpentiere</em></td>
 <td>Learning while you sprint: a short talk from a UX, tech writing,
 or engineering expert.
 See mini-talk overviews in <a href="https://docs.google.com/document/d/1dOWS8riLNjRKvrtiK-lDLD_CU9ugnQdfDfeSuwJAI8E/edit?usp=sharing">learning on the sprint</a>.</td>
