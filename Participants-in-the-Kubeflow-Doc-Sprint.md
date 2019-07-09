@@ -5,6 +5,7 @@ These are the people taking part in the [Kubeflow Doc Sprint](/kubeflow/website/
 | Participant        | Organization | Area of interest |
 | -----------        | ------------ | ---------------- |
 | sarahmaddox        | Google       | Technical writing |
+| Thea Lamkin        | Google       | Documenting community/governance processes |
 | Carmine Rimi       | Canonical    | All of the above, but Product Management and Tech Writing in particular. |
 | asood              | IBM          | Development of Kubeflow components and features |
 | Anagha             | soroco       | Technical writing |
@@ -58,3 +59,4 @@ These are the people taking part in the [Kubeflow Doc Sprint](/kubeflow/website/
 | Jeremy Lewi         | Google | Development of Kubeflow components and features |
 | Fabien Da Silva     | Atos/Worldline | All above, but especially interested in improving my technical knowledge of KF and technical writing |
 | pdmack              | Red Hat Inc. | OpenShift-specific notes |
+| josiemundi          | Ageas        | Developing knowledge of KF and development |
