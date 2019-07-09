@@ -134,10 +134,11 @@ reviews. Tech writing reviewers include:
 * joeliedtke
 * thedriftofwords 
 * alecglassford
+* ccarpentiere (Wednesday only)
 
 If you have any questions, please contact
 [events@kubeflow.org](mailto:events@kubeflow.org) or ask us in the
-**_#doc-sprint **_channel in the
+**#doc-sprint** channel in the
 [Kubeflow Slack workspace](https://join.slack.com/t/kubeflow/shared_invite/enQtNDg5MTM4NTQyNjczLWUyZGI1ZmExZWExYWY4YzlkOWI4NjljNjJhZjhjMjEwNGFjNmVkNjg2NTg4M2I0ZTM5NDExZWI5YTIyMzVmNzM).
 
 ## Quick questions and answers
@@ -156,7 +157,7 @@ Participants are welcome from all time zones. Take a look at the
 [agenda](https://github.com/kubeflow/website/wiki/Agenda-for-Kubeflow-Doc-Sprint)
 to see if you can join one of the online calls. Even if the call times don't
 suit you, sign up and let us know you're taking part and we'll make sure you
-have work to do. Join the **_#doc-sprint **_channel in the Kubeflow Slack
+have work to do. Join the **#doc-sprint** channel in the Kubeflow Slack
 workspace
 ([invitation to Kubeflow Slack](https://join.slack.com/t/kubeflow/shared_invite/enQtNDg5MTM4NTQyNjczLWUyZGI1ZmExZWExYWY4YzlkOWI4NjljNjJhZjhjMjEwNGFjNmVkNjg2NTg4M2I0ZTM5NDExZWI5YTIyMzVmNzM))
 to chat with other sprinters about your progress and any roadblocks you may
