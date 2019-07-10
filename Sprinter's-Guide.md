@@ -79,6 +79,7 @@ If not, you can do it during the sprint:
     and code _cells_ on the same page. The page is interactive, in that you can
     run the code cells and see the results displayed on the page. If you have
     edit rights to the page, you can also update the text and code cells.
+* Join the **#doc-sprint** channel in the [Kubeflow Slack workspace](https://join.slack.com/t/kubeflow/shared_invite/enQtNDg5MTM4NTQyNjczLWUyZGI1ZmExZWExYWY4YzlkOWI4NjljNjJhZjhjMjEwNGFjNmVkNjg2NTg4M2I0ZTM5NDExZWI5YTIyMzVmNzM), so that you can chat to other sprinters.
 
 ## What to work on
 
