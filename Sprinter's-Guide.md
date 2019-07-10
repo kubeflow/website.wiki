@@ -120,6 +120,17 @@ Here are some useful guides to updating the docs:
 +   For guidance on writing effective documentation, see the
     [style guide for the Kubeflow docs](https://kubeflow.org/docs/about/style-guide/).
 
+## Talking to each other
+
+* Live in the room and over video conference
+* In [Kubeflow Slack](https://join.slack.com/t/kubeflow/shared_invite/enQtNDg5MTM4NTQyNjczLWUyZGI1ZmExZWExYWY4YzlkOWI4NjljNjJhZjhjMjEwNGFjNmVkNjg2NTg4M2I0ZTM5NDExZWI5YTIyMzVmNzM): **#doc-sprint**
+* Comments on issues and PRs
+
+Remember:
+
+* Include remote participants
+* Be aware of multiple time zones
+
 ## Reviewers and contacts
 
 In general, a reviewer must be a member of the OWNERS file in the relevant repo
