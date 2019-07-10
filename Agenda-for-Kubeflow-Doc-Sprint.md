@@ -42,7 +42,7 @@ Notes:
 See mini-talk overviews in <a href="https://docs.google.com/document/d/1dOWS8riLNjRKvrtiK-lDLD_CU9ugnQdfDfeSuwJAI8E/edit?usp=sharing">learning on the sprint</a>.</td>
 </tr>
 <tr>
-<td>9.15am</td>
+<td>9.45am</td>
 <td>Sprint introductions (timezone 1)<br>
 <em>(sarahmaddox)</em></td>
 <td>See deck: <a href="https://docs.google.com/presentation/d/1Bi0iFCRrTIa8g9w70TYVoVtSZU2Dw7Q3LAFVt7judrQ/edit?usp=sharing">Sprint kickoff and Kanban</a>.</td>
