@@ -96,7 +96,7 @@ See mini-talk overviews in <a href="https://docs.google.com/document/d/1dOWS8riL
 See mini-talk overviews in <a href="https://docs.google.com/document/d/1dOWS8riLNjRKvrtiK-lDLD_CU9ugnQdfDfeSuwJAI8E/edit?usp=sharing">learning on the sprint</a>.</td>
 </tr>
 <tr>
-<td>4.14pm</td>
+<td>4.15pm</td>
 <td>Sprint introductions and a quick look at the doc sprint Kanban board<br>
 <em>(sarahmaddox)</em></td>
 <td>See deck: <a href="https://docs.google.com/presentation/d/1Bi0iFCRrTIa8g9w70TYVoVtSZU2Dw7Q3LAFVt7judrQ/edit?usp=sharing">Sprint kickoff and Kanban</a>.</td>
