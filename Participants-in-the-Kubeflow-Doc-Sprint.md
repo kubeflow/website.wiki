@@ -60,3 +60,4 @@ These are the people taking part in the [Kubeflow Doc Sprint](/kubeflow/website/
 | Fabien Da Silva     | Atos/Worldline | All above, but especially interested in improving my technical knowledge of KF and technical writing |
 | pdmack              | Red Hat Inc. | OpenShift-specific notes |
 | josiemundi          | Ageas        | Developing knowledge of KF and development |
+| Swapnil Ogale       | iCreateDocs  | Technical writing |
