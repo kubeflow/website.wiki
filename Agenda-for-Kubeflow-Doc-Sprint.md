@@ -151,7 +151,7 @@ Review the <a href="https://github.com/orgs/kubeflow/projects/21?fullscreen=true
 <tr>
 <td>12.30pm</td>
 <td>Mini talk 4<br>
-<em><b>UX best practice</b>, by Maggie Lynn</em></td>
+<em><b>UX best practice</b>, by Katie O'Leary</em></td>
 <td>Learning while you sprint: a short talk from a UX, tech writing,
 or engineering expert.
 See mini-talk overviews in <a href="https://docs.google.com/document/d/1dOWS8riLNjRKvrtiK-lDLD_CU9ugnQdfDfeSuwJAI8E/edit?usp=sharing">learning on the sprint</a>.</td>
@@ -182,14 +182,6 @@ See mini-talk overviews in <a href="https://docs.google.com/document/d/1dOWS8riL
 <td>What we're working on, blockers, asks for help, bugs fixed.<br>
 <br>
 Review the <a href="https://github.com/orgs/kubeflow/projects/21?fullscreen=true">doc-sprint Kanban board</a> and refactor our working groups.</td>
-</tr>
-<tr>
-<td>4.30pm</td>
-<td>Mini talk 6<br>
-<em><b>UX best practice</b>, by Katie O'Leary</em></td>
-<td>Learning while you sprint: a short talk from a UX, tech writing,
-or engineering expert.
-See mini-talk overviews in <a href="https://docs.google.com/document/d/1dOWS8riLNjRKvrtiK-lDLD_CU9ugnQdfDfeSuwJAI8E/edit?usp=sharing">learning on the sprint</a>.</td>
 </tr>
 </tbody>
 </table>
