@@ -62,3 +62,4 @@ These are the people taking part in the [Kubeflow Doc Sprint](/kubeflow/website/
 | josiemundi          | Ageas        | Developing knowledge of KF and development |
 | Swapnil Ogale       | iCreateDocs  | Technical writing |
 | Josh Bottum         | Arrikto      | Product management |
+| Yannis Zarkadas     | Arrikto      | Development of Kubeflow components and features |
