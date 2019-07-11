@@ -18,7 +18,7 @@ Notes:
 +   Thursday July 11: Sprint updates; docs/code development; learning sessions.
 +   Friday July 12: Docs/code development; sprint demos.
 
-# Wednesday, July 10
+# Kubeflow Doc Sprint - Wednesday, July 10
 
 <table>
 <thead>
@@ -118,7 +118,7 @@ See mini-talk overviews in <a href="https://docs.google.com/document/d/1dOWS8riL
 </tbody>
 </table>
 
-# Thursday, July 11
+# Kubeflow Doc Sprint - Thursday, July 11
 
 <table>
 <thead>
@@ -186,7 +186,7 @@ Review the <a href="https://github.com/orgs/kubeflow/projects/21?fullscreen=true
 </tbody>
 </table>
 
-# Friday, July 12
+# Kubeflow Doc Sprint - Friday, July 12
 
 <table>
 <thead>
