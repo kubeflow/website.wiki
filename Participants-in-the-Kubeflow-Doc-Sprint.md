@@ -61,3 +61,4 @@ These are the people taking part in the [Kubeflow Doc Sprint](/kubeflow/website/
 | pdmack              | Red Hat Inc. | OpenShift-specific notes |
 | josiemundi          | Ageas        | Developing knowledge of KF and development |
 | Swapnil Ogale       | iCreateDocs  | Technical writing |
+| Josh Bottum         | Arrikto      | Product management |
