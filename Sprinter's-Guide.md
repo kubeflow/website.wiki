@@ -153,6 +153,11 @@ If you have any questions, please contact
 **#doc-sprint** channel in the
 [Kubeflow Slack workspace](https://join.slack.com/t/kubeflow/shared_invite/enQtNDg5MTM4NTQyNjczLWUyZGI1ZmExZWExYWY4YzlkOWI4NjljNjJhZjhjMjEwNGFjNmVkNjg2NTg4M2I0ZTM5NDExZWI5YTIyMzVmNzM).
 
+## Sprint demos
+
+Add your work to this doc, for mentioning during the sprint demos session:
+[https://bit.ly/30uQ8lE](https://bit.ly/30uQ8lE)
+
 ## Quick questions and answers
 
 ### How do I register to take part in the Kubeflow Doc Sprint?
