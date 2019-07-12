@@ -63,3 +63,4 @@ These are the people taking part in the [Kubeflow Doc Sprint](/kubeflow/website/
 | Swapnil Ogale       | iCreateDocs  | Technical writing |
 | Josh Bottum         | Arrikto      | Product management |
 | Yannis Zarkadas     | Arrikto      | Development of Kubeflow components and features |
+| Iman Tabrizian      | University of Toronto | Technical writing |
