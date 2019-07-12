@@ -225,7 +225,9 @@ Review the <a href="https://github.com/orgs/kubeflow/projects/21?fullscreen=true
 <td>2pm</td>
 <td>Prepare for sprint demos<br>
 <em>(all)</em></td>
-<td></td>
+<td>Add your work to this doc, for mentioning during the sprint demos session:
+<a href="https://bit.ly/30uQ8lE">https://bit.ly/30uQ8lE</a>
+</td>
 </tr>
 <tr>
 <td>3pm</td>
