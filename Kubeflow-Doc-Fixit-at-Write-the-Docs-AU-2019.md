@@ -73,7 +73,11 @@ Follow these steps to raise an issue in GitHub for the page that you've chosen t
 
       `WtD fixit: Readability improvements for <ENTER YOUR PAGE TITLE HERE>`
 
-1. In the second text box, enter an issue description: Copy the text from the **Things to fix** cell in the spreadsheet.
+1. Check that the auto-generated URL in the second text box matches the URL of
+  the page you want to update. If the URL is not correct, change the URL.
+
+1. In the second text box, below the URL, enter an issue description. You can
+  just copy and paste the text from the **Things to fix** cell in the spreadsheet.
 
 1. Click **Submit new issue**.
 
@@ -123,7 +127,7 @@ Below is the basic workflow for editing a page using the GitHub user interface (
 1. Optionally, change the branch name. The default branch name is `yourusername-patch-1`.
 
 1. Click **Propose file change**. A new screen appears, offering you the 
-  opportunity to **Open a pull request**.
+  opportunity to open a pull request.
 
 1. Optionally, edit the pull request title and description.
 
