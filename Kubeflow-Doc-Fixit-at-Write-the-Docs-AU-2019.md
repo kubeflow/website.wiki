@@ -61,11 +61,31 @@ Here's how you can prepare for the Kubeflow doc fixit:
 
 ## How to raise an issue
 
-TODO
+Follow these steps to raise an issue in GitHub for the page that you've chosen to update:
+
+1. Sign in to GitHub if you haven't yet done so.
+
+1. Go to the page that you want to edit on the [Kubeflow website](https://www.kubeflow.org/docs/).
+
+1. Click **Create documentation issue**.
+
+1. In the first text box, enter an issue title of this format: 
+
+      `WtD fixit: Readability improvements for <ENTER YOUR PAGE TITLE HERE>`
+
+1. In the second text box, enter an issue description: Copy the text from the **Things to fix** cell in the spreadsheet.
+
+1. Click **Submit new issue**.
+
+1. Make a note of the issue URL, or just keep the tab open. 
+  You need the issue URL later, to associate your pull request (PR)
+  with the issue.
 
 ## How to update the docs
 
 Below is the basic workflow for editing a page using the GitHub user interface (UI):
+
+1. Sign in to GitHub if you haven't yet done so.
 
 1. Go to the page that you want to edit on the [Kubeflow website](https://www.kubeflow.org/docs/).
 
@@ -88,10 +108,15 @@ Below is the basic workflow for editing a page using the GitHub user interface (
 1. When you are ready to submit your changes, scroll down to the **Commit changes**
    section at the bottom of the editing area
 
-      * Enter a short description of your update. This short description becomes the 
-        title of your pull request (PR).
+      * Enter the following short description of your update. This short description becomes the 
+        title of your pull request (PR):
 
-      * Optionally, enter a longer description in the second text box.
+        `WtD fixit: Readability improvements for <ENTER YOUR PAGE TITLE HERE>`
+
+      * In the second text box (for the extended description), enter the following text, replacing
+        `YOUR ISSUE URL` with the URL of the issue that you created earlier:
+
+        `Fixes YOUR ISSUE URL`
 
 1. Select the radio button to **Create a new branch for this commit and start a pull request**.
 
