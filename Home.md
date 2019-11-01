@@ -1,5 +1,6 @@
 Welcome to the wiki for the Kubeflow docs!
 
-* Read about the [**Kubeflow Doc Sprint**](/kubeflow/website/wiki/Kubeflow-Doc-Sprint). That's like a hackathon for docs. Over the
-  course of three days, we'll develop tutorials and fix documentation bugs. You
-  can join us at the Google office in Kirkland, or work remotely from anywhere.
+* *Upcoming event:* [Kubeflow Doc Fixit at Write the Docs AU 2019](https://github.com/kubeflow/website/wiki/Kubeflow-Doc-Fixit-at-Write-the-Docs-AU-2019)
+
+* *Past event:* Read about the [Kubeflow Doc Sprint](/kubeflow/website/wiki/Kubeflow-Doc-Sprint). That's like a hackathon for docs. Over the
+  course of three days, we developed tutorials and fixed documentation bugs.
