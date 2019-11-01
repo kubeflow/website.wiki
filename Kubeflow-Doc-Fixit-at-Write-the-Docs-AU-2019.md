@@ -59,45 +59,39 @@ Here's how you can prepare for the Kubeflow doc fixit:
 -  It's not mandatory to do any prework, but it will help if you know some
    [Markdown](https://www.markdownguide.org/basic-syntax).
 
+## How to raise an issue
+
+TODO
+
 ## How to update the docs
 
 Below is the basic workflow for editing a page using the GitHub user interface (UI):
 
-1. Log in to GitHub.
-1. Fork the Kubeflow website repository:
+1. Go to the page that you want to edit on the [Kubeflow website](https://www.kubeflow.org/docs/).
 
-    * Go to the [kubeflow/website repository](https://github.com/kubeflow/website).
-    * Click **Fork**.
-    * When asked **Where should we fork website**, click your username. For the rest
-      of this guide, let's assume your username is `yourusername`.
-    * Wait a few seconds while GitHub makes a copy of the repository at
-     `https://github.com/yourusername/website`. This copy is your *fork*
-     of the `kubeflow/website` repository.
-
-1. In your fork of the repository, go to the page that you want to edit:
-
-    * Click the **content** directory.
-    * Click the **docs** directory.
-    * Examine the URL of the page that you want to update, and use the path
-      in the URL after the `/docs` element to find the corresponding file
-      in your fork of the repository.
+1. Click **Edit this page**. The corresponding file opens in the GitHub repository.
 
       For example, if you want to update this page:
 
       `https://www.kubeflow.org/docs/upgrading/upgrade/`
 
-      Then you need to edit this file in your fork of the repository:
+      Then you need to edit this file in the repository:
 
-      `yourusername/website/content/docs/upgrading/upgrade.md`
+      `https://github.com/kubeflow/website/blob/master/content/docs/upgrading/upgrade.md`
 
-1. Click the edit icon (a pencil) and update the file.
+1. Update the content as described in the issue spreadsheet.
 
 1. Click **Preview changes** at the top of the editing area to see the effect of your changes.
 
-1. Under **Commit changes** at the bottom of the editing area, enter a short description of
-   your update. This short description becomes the title of your pull request (PR).
+1. If you need to make more changes, click **Edit file** at the top of the preview area.
 
-1. Optionally, enter a longer description in the second text box under **Commit changes**.
+1. When you are ready to submit your changes, scroll down to the **Commit changes**
+   section at the bottom of the editing area
+
+      * Enter a short description of your update. This short description becomes the 
+        title of your pull request (PR).
+
+      * Optionally, enter a longer description in the second text box.
 
 1. Select the radio button to **Create a new branch for this commit and start a pull request**.
 
@@ -108,9 +102,18 @@ Below is the basic workflow for editing a page using the GitHub user interface (
 
 1. Optionally, edit the pull request title and description.
 
-1. Click **Create pull request**.
+1. Click **Create pull request**. You have now sent a request to the repository
+  maintainers to review your change.
 
-1. 
+1. Check the online preview of your changes:
+
+      * Wait for the automated PR workflow to do some checks. When it's ready,
+        you should see a comment like this: **deploy/netlify — Deploy preview ready!**
+      * Click **Details** to the right of "Deploy preview ready" to see a preview
+        of your updates.
+
+1. Tell one of the **friendly fixit helpers** that your change is ready for review.
+
 
 ### More guides
 
