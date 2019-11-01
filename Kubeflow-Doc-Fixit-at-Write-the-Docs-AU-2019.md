@@ -95,7 +95,7 @@ Below is the basic workflow for editing a page using the GitHub user interface (
 
 1. Select the radio button to **Create a new branch for this commit and start a pull request**.
 
-1. Optionally,change the branch name. The default branch name is `yourusername-patch-1`.
+1. Optionally, change the branch name. The default branch name is `yourusername-patch-1`.
 
 1. Click **Propose file change**. A new screen appears, offering you the 
   opportunity to **Open a pull request**.
