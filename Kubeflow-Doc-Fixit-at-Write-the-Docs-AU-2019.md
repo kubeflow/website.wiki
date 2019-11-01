@@ -61,7 +61,7 @@ Here's how you can prepare for the Kubeflow doc fixit:
 
 ## How to update the docs
 
-The basic workflow is as follows:
+Below is the basic workflow for editing a page using the GitHub user interface (UI):
 
 1. Log in to GitHub.
 1. Fork the Kubeflow website repository:
@@ -90,6 +90,27 @@ The basic workflow is as follows:
 
       `yourusername/website/content/docs/upgrading/upgrade.md`
 
+1. Click the edit icon (a pencil) and update the file.
+
+1. Click **Preview changes** at the top of the editing area to see the effect of your changes.
+
+1. Under **Commit changes** at the bottom of the editing area, enter a short description of
+   your update. This short description becomes the title of your pull request (PR).
+
+1. Optionally, enter a longer description in the second text box under **Commit changes**.
+
+1. Select the radio button to **Create a new branch for this commit and start a pull request**.
+
+1. Optionally,change the branch name. The default branch name is `yourusername-patch-1`.
+
+1. Click **Propose file change**. A new screen appears, offering you the 
+  opportunity to **Open a pull request**.
+
+1. Optionally, edit the pull request title and description.
+
+1. Click **Create pull request**.
+
+1. 
 
 ### More guides
 
