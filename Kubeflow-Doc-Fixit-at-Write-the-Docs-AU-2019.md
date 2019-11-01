@@ -59,6 +59,65 @@ Here's how you can prepare for the Kubeflow doc fixit:
 -  It's not mandatory to do any prework, but it will help if you know some
    [Markdown](https://www.markdownguide.org/basic-syntax).
 
+## How to update the docs
+
+The basic workflow is as follows:
+
+1. Log in to GitHub.
+1. Fork the Kubeflow website repository:
+
+    * Go to the [kubeflow/website repository](https://github.com/kubeflow/website).
+    * Click **Fork**.
+    * When asked **Where should we fork website**, click your username. For the rest
+      of this guide, let's assume your username is `yourusername`.
+    * Wait a few seconds while GitHub makes a copy of the repository at
+     `https://github.com/yourusername/website`. This copy is your *fork*
+     of the `kubeflow/website` repository.
+
+1. In your fork of the repository, go to the page that you want to edit:
+
+    * Click the **content** directory.
+    * Click the **docs** directory.
+    * Examine the URL of the page that you want to update, and use the path
+      in the URL after the `/docs` element to find the corresponding file
+      in your fork of the repository.
+
+      For example, if you want to update this page:
+
+      `https://www.kubeflow.org/docs/upgrading/upgrade/`
+
+      Then you need to edit this file in your fork of the repository:
+
+      `yourusername/website/content/docs/upgrading/upgrade.md`
+
+
+### More guides
+
+Here are some useful guides for updating the docs:
+
++   The
+    [style guide for the Kubeflow docs](https://kubeflow.org/docs/about/style-guide/)
+    is a useful reference when you need to know the patterns we follow for capitalization,
+    spelling, and so on.
+
++   The Kubeflow website README includes a
+    [guide to updating the docs](https://github.com/kubeflow/website/blob/master/README.md),
+    including:
+
+    +   A quickstart for those who are familiar with GitHub and just
+        want to update a doc page and preview the resulting web page online.
+    +   How to set up your own doc server so that you can preview your
+        changes locally as you type. *Setting up your own doc server is fun, but
+        it's not necessary for small fixes. You ad your PR reviewers
+        can preview your changes online before merging them into the repo.
+    +   Information about the documentation theme and styles.
+    +   A "quick guide to working with a GitHub repo", for people who
+        don't use git or GitHub often.
+
++   For further information about the GitHub workflow, refer to the
+    [GitHub guide to pull requests](https://help.github.com/en/articles/creating-a-pull-request)
+    or ask a co-sprinter at the Kubeflow Doc Sprint.
+
 ## References
 
 -  Details of the
