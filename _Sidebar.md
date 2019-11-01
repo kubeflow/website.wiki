@@ -1,6 +1,8 @@
 * [Home](/kubeflow/website/wiki)
 
-* [Kubeflow Doc Sprint](/kubeflow/website/wiki/Kubeflow-Doc-Sprint)
+* [Kubeflow Doc Fixit at Write the Docs AU 2019](https://github.com/kubeflow/website/wiki/Kubeflow-Doc-Fixit-at-Write-the-Docs-AU-2019)
+
+* [(Past event) Kubeflow Doc Sprint](/kubeflow/website/wiki/Kubeflow-Doc-Sprint)
 
     * [Agenda / schedule](/kubeflow/website/wiki/Agenda-for-Kubeflow-Doc-Sprint)
 
