@@ -194,7 +194,7 @@ Here are some useful guides for updating the docs:
 
 ## References
 
--  [Introductory deck](https://docs.google.com/presentation/d/16A21sGJ3OIRknJJl5DyiEPDfHRHDDSrzlzu6h21Vh1U/edit#slide=id.g73ce6f03f3_0_1759)
+-  [Introductory deck](https://docs.google.com/presentation/d/16A21sGJ3OIRknJJl5DyiEPDfHRHDDSrzlzu6h21Vh1U/edit#slide=id.g73ce6f03f3_0_1759).
 -  Details of the
    [Kubeflow doc fixit on the Write the Docs AU site](https://www.writethedocs.org/conf/australia/2019/doc-fixit-kubeflow/).
 -  The [Kubeflow documentation site](https://www.kubeflow.org/).
