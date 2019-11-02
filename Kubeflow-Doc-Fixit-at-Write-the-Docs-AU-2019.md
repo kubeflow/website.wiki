@@ -36,7 +36,7 @@ Here's how the fixit works:
 
     *Why create an issue?* It's a widely-used process in open source to create
     an issue in the project issue tracker. The issue provides a good place
-    for discussion before making the update, and allows the team to track work
+    for discussion before making the update, and allows the community to track work
     requested and done. By raising an issue during the doc fixit, you're
     contributing useful information to the Kubeflow website project, and also
     learning a bit about open source processes and tools.
