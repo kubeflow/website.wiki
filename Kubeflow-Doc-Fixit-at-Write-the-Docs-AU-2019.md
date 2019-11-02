@@ -33,6 +33,14 @@ Here's how the fixit works:
 -  The fixit assistants help the participants create GitHub IDs where necessary.
 -  Each participant creates an issue in the GitHub issue tracker, describing
    the bug they're about to fix.
+
+    *Why create an issue?* It's a widely-used process in open source to create
+    an issue in the project issue tracker. The issue provides a good place
+    for discussion before making the update, and allows the team to track work
+    requested and done. By raising an issue during the doc fixit, you're
+    contributing useful information to the Kubeflow website project, and also
+    learning a bit about open source processes and tools.
+
 -  The participant then updates the relevant doc on GitHub and sends a pull
    request (PR) for review.
 -  The fixit assistants help people sign the contributor licence
@@ -87,51 +95,64 @@ Follow these steps to raise an issue in GitHub for the page that you've chosen t
 
 ## How to update the docs
 
-Below is the basic workflow for editing a page using the GitHub user interface (UI):
+Below is the basic workflow for editing a page using the GitHub user interface
+(UI). If you prefer to use the command line interface (CLI) or other tools,
+please do go ahead and use those instead.
+
+Follow these steps to edit a page using the GitHub UI:
 
 1. Sign in to GitHub if you haven't yet done so.
 
 1. Go to the page that you want to edit on the [Kubeflow website](https://www.kubeflow.org/docs/).
 
-1. Click **Edit this page**. The corresponding file opens in the GitHub repository.
+1. Click **Edit this page**.
 
-      For example, if you want to update this page:
+1. If this is the first time you're updating a file in the Kubeflow
+  website repository, a screen opens asking you to *fork* the repository. A
+  fork is a copy of the repository where you can make your updates before
+  submitting them for review. You only have to do this once:
 
-      `https://www.kubeflow.org/docs/upgrading/upgrade/`
+    * Click **Fork this repository**.
+    * If GitHub asks you **Where should we fork website** and offers your
+      username as an option, click the link on your username.	
+    * Wait a few seconds while GitHub makes a copy of the repository at	
+     `https://github.com/yourusername/website`. This copy is your *fork*	
+     of the `kubeflow/website` repository.
 
-      Then you need to edit this file in the repository:
-
-      `https://github.com/kubeflow/website/blob/master/content/docs/upgrading/upgrade.md`
-
-1. Update the content as described in the issue spreadsheet.
+1. The GitHub editor interface opens for the selected page.
+  Update the content as described in the issue spreadsheet.
 
 1. Click **Preview changes** at the top of the editing area to see the effect of your changes.
 
 1. If you need to make more changes, click **Edit file** at the top of the preview area.
 
-1. When you are ready to submit your changes, scroll down to the **Commit changes**
-   section at the bottom of the editing area
+1. When you are ready to submit your changes, scroll down to the 
+  **Propose file change**
+   section at the bottom of the editing area.
 
       * Enter the following short description of your update. This short description becomes the 
         title of your pull request (PR):
 
         `WtD fixit: Readability improvements for <ENTER YOUR PAGE TITLE HERE>`
 
+        If you see a **ProTip** from GitHub about great commit summaries 
+        containing fewer than 50 characters, you can safely ignore the tip.
+
       * In the second text box (for the extended description), enter the following text, replacing
         `YOUR ISSUE URL` with the URL of the issue that you created earlier:
 
         `Fixes YOUR ISSUE URL`
 
-1. Select the radio button to **Create a new branch for this commit and start a pull request**.
-
-1. Optionally, change the branch name. The default branch name is `yourusername-patch-1`.
-
 1. Click **Propose file change**. A new screen appears, offering you the 
   opportunity to open a pull request.
 
+1. Click **Create pull request**. 
+
 1. Optionally, edit the pull request title and description.
 
-1. Click **Create pull request**. You have now sent a request to the repository
+1. Make sure **Allow edits from maintainers** remains checked.
+
+1. Click **Create pull request** again. You have now sent a request to the repository
   maintainers to review your change.
 
 1. Check the online preview of your changes:
@@ -160,8 +181,8 @@ Here are some useful guides for updating the docs:
     +   A quickstart for those who are familiar with GitHub and just
         want to update a doc page and preview the resulting web page online.
     +   How to set up your own doc server so that you can preview your
-        changes locally as you type. *Setting up your own doc server is fun, but
-        it's not necessary for small fixes. You ad your PR reviewers
+        changes locally as you type. Setting up your own doc server is fun, but
+        it's not necessary for small fixes. You and your PR reviewers
         can preview your changes online before merging them into the repo.
     +   Information about the documentation theme and styles.
     +   A "quick guide to working with a GitHub repo", for people who
