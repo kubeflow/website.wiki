@@ -25,6 +25,7 @@ The doc fixit hosts are:
 
 Here's how the fixit works:
 
+-  We’ll start with a short introduction to the Kubeflow open source project.
 -  We have a spreadsheet with a list of doc bugs that
    need fixing. The bugs are the type of problem that you can fix without
    knowing the software that the docs cover: typos, consistency in page
