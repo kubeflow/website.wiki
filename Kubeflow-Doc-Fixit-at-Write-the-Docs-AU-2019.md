@@ -26,7 +26,9 @@ The doc fixit hosts are:
 Here's how the fixit works:
 
 -  We’ll start with a short introduction to the Kubeflow open source project.
--  We have a spreadsheet with a list of doc bugs that
+-  We have a 
+  [spreadsheet](https://docs.google.com/spreadsheets/d/1hIl8fqmSsw6YHXS-91DulfvseF0jyP08r2q_qh80fHQ/edit#gid=0) 
+   with a list of doc bugs that
    need fixing. The bugs are the type of problem that you can fix without
    knowing the software that the docs cover: typos, consistency in page
    structure, capitalization, and so on.
@@ -86,7 +88,8 @@ Follow these steps to raise an issue in GitHub for the page that you've chosen t
   the page you want to update. If the URL is not correct, change the URL.
 
 1. In the second text box, below the URL, enter an issue description. You can
-  just copy and paste the text from the **Things to fix** cell in the spreadsheet.
+  just copy and paste the text from the **Things to fix** cell in the spreadsheet
+  of docs to fix.
 
 1. Click **Submit new issue**.
 
@@ -121,7 +124,7 @@ Follow these steps to edit a page using the GitHub UI:
      of the `kubeflow/website` repository.
 
 1. The GitHub editor interface opens for the selected page.
-  Update the content as described in the issue spreadsheet.
+  Update the content as described in the spreadsheet of docs to fix.
 
 1. Click **Preview changes** at the top of the editing area to see the effect of your changes.
 
@@ -196,6 +199,8 @@ Here are some useful guides for updating the docs:
 ## References
 
 -  [Introductory deck](https://docs.google.com/presentation/d/16A21sGJ3OIRknJJl5DyiEPDfHRHDDSrzlzu6h21Vh1U/edit#slide=id.g73ce6f03f3_0_1759).
+-  [Spreadsheet](https://docs.google.com/spreadsheets/d/1hIl8fqmSsw6YHXS-91DulfvseF0jyP08r2q_qh80fHQ/edit#gid=0)
+   containing the list of docs to fix. 
 -  Details of the
    [Kubeflow doc fixit on the Write the Docs AU site](https://www.writethedocs.org/conf/australia/2019/doc-fixit-kubeflow/).
 -  The [Kubeflow documentation site](https://www.kubeflow.org/).
