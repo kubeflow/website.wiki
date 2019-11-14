@@ -97,6 +97,8 @@ Follow these steps to raise an issue in GitHub for the page that you've chosen t
   You need the issue URL later, to associate your pull request (PR)
   with the issue.
 
+1. Copy the issue URL into your row in the spreadsheet of docs that need fixing.
+
 ## How to update the docs
 
 Below is the basic workflow for editing a page using the GitHub user interface
