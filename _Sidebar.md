@@ -2,7 +2,7 @@
 
 * [Kubeflow Doc Fixit at Write the Docs AU 2019](https://github.com/kubeflow/website/wiki/Kubeflow-Doc-Fixit-at-Write-the-Docs-AU-2019)
 
-* [(Past event) Kubeflow Doc Sprint](/kubeflow/website/wiki/Kubeflow-Doc-Sprint)
+* [Kubeflow Doc Sprint](/kubeflow/website/wiki/Kubeflow-Doc-Sprint)
 
     * [Agenda / schedule](/kubeflow/website/wiki/Agenda-for-Kubeflow-Doc-Sprint)
 
@@ -15,3 +15,5 @@
     * [Focus areas and goals](/kubeflow/website/wiki/Focus-areas-and-goals)
 
     * [Participants](/kubeflow/website/wiki/Participants-in-the-Kubeflow-Doc-Sprint)
+
+    * [*(Past event) Kubeflow Doc Sprint July 2019*](kubeflow/website/wiki/(Past-event)-Kubeflow-Doc-Sprint-July-2019)
