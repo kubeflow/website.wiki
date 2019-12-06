@@ -102,8 +102,10 @@ Here are some useful guides to updating the docs:
     +   How to set up your own doc server so that you can preview your
         changes locally as you type.
     +   Information about the documentation theme and styles.
-    +   A "quick guide to working with a GitHub repo", for people who
-        don't use git or GitHub often.
+
++   The wiki offers a
+    [quick guide to working with a GitHub repo](/kubeflow/website/wiki/Quick-guide-to-working-with-a-GitHub-repo),
+    for people who don't use git or GitHub often.
 
 +   Templates:
 
