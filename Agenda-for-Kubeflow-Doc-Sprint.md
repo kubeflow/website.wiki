@@ -1,24 +1,24 @@
 Welcome to the agenda (schedule) for the
-[Kubeflow Doc Sprint](/kubeflow/website/wiki/Kubeflow-Doc-Sprint).
+[Kubeflow Doc Sprint, February 2020](/kubeflow/website/wiki/Kubeflow-Doc-Sprint).
 
 Notes:
 
 +   All dates and times are in Pacific Time (PT) but we welcome people in all time zones.
-+   The year is **2019**. :relieved:
++   The year is **2020**. :relieved:
 +   You can write docs and code whenever you wish, during the days of the
     doc sprint! There's no need to stick to the time slots marked "Develop docs
     and code". 
 +   We'll cater for multiple time zones when counting up the results of the doc
     sprint, by making sure that we include PRs merged and bugs fixed within the
-    date range of July 10-12 everywhere in the world.
+    date range of February 10-12 everywhere in the world.
 
 # Summary of agenda
 
-+   Wednesday July 10: Welcome; docs/code development; learning sessions.
-+   Thursday July 11: Sprint updates; docs/code development; learning sessions.
-+   Friday July 12: Docs/code development; sprint demos.
++   Monday February 10: Welcome; docs/code development; learning sessions.
++   Tuesday February 11: Sprint updates; docs/code development; learning sessions.
++   Wednesday February 12: Docs/code development; sprint demos.
 
-# Kubeflow Doc Sprint - Wednesday, July 10
+# Kubeflow Doc Sprint - Monday, February 10, 2020
 
 <table>
 <thead>
@@ -38,14 +38,13 @@ Notes:
 <td>9.30am</td>
 <td>Welcome and Kubeflow overview (timezone 1)<br>
 <em>(thealamkin)</em></td>
-<td>Welcome and introduction to Kubeflow.
-See mini-talk overviews in <a href="https://docs.google.com/document/d/1dOWS8riLNjRKvrtiK-lDLD_CU9ugnQdfDfeSuwJAI8E/edit?usp=sharing">learning on the sprint</a>.</td>
+<td></td>
 </tr>
 <tr>
 <td>9.45am</td>
 <td>Sprint introductions (timezone 1)<br>
 <em>(sarahmaddox)</em></td>
-<td>See deck: <a href="https://docs.google.com/presentation/d/1Bi0iFCRrTIa8g9w70TYVoVtSZU2Dw7Q3LAFVt7judrQ/edit?usp=sharing">Sprint kickoff and Kanban</a>.</td>
+<td></td>
 </tr>
 <tr>
 <td>10am</td>
@@ -63,19 +62,19 @@ Choose partners or working groups.</td>
 </tr>
 <tr>
 <td>12.30pm</td>
-<td>Mini talk 1<br>
-<em><b>A short guide to writing well</b>, by The Other Dave</em></td>
+<td>Lightning talk 1<br>
+<em>Details coming soon.</em></td>
 <td>Learning while you sprint: a short talk from a UX, tech writing,
 or engineering expert.
-See mini-talk overviews in <a href="https://docs.google.com/document/d/1dOWS8riLNjRKvrtiK-lDLD_CU9ugnQdfDfeSuwJAI8E/edit?usp=sharing">learning on the sprint</a>.</td>
+</td>
 </tr>
 <tr>
 <td>12.45pm</td>
-<td>Mini talk 2<br>
-<em><b>Passive resistance</b> by Christa Carpentiere</em></td>
+<td>Lightning talk 2<br>
+<em>Details coming soon.</em></td>
 <td>Learning while you sprint: a short talk from a UX, tech writing,
 or engineering expert.
-See mini-talk overviews in <a href="https://docs.google.com/document/d/1dOWS8riLNjRKvrtiK-lDLD_CU9ugnQdfDfeSuwJAI8E/edit?usp=sharing">learning on the sprint</a>.</td>
+</td>
 </tr>
 <tr>
 <td><strong>1pm</strong></td>
@@ -92,23 +91,22 @@ See mini-talk overviews in <a href="https://docs.google.com/document/d/1dOWS8riL
 <td>4pm</td>
 <td>Welcome and Kubeflow overview (repeated to allow for multiple timezones)<br>
 <em>(thealamkin)</em></td>
-<td>Welcome and introduction to Kubeflow.
-See mini-talk overviews in <a href="https://docs.google.com/document/d/1dOWS8riLNjRKvrtiK-lDLD_CU9ugnQdfDfeSuwJAI8E/edit?usp=sharing">learning on the sprint</a>.</td>
+<td></td>
 </tr>
 <tr>
 <td>4.15pm</td>
 <td>Sprint introductions and a quick look at the doc sprint Kanban board<br>
 <em>(sarahmaddox)</em></td>
-<td>See deck: <a href="https://docs.google.com/presentation/d/1Bi0iFCRrTIa8g9w70TYVoVtSZU2Dw7Q3LAFVt7judrQ/edit?usp=sharing">Sprint kickoff and Kanban</a>.</td>
+<td></td>
 </tr>
 
 <tr>
 <td>4.30pm</td>
-<td>Mini talk 3<br>
-<em><b>Experiencing Kubeflow as a new user</b>, by Maanav Dalal, Rebecca McFadden, and Mohona Ahmed</em></td>
+<td>Lightning talk 3<br>
+<em>Details coming soon.</em></td>
 <td>Learning while you sprint: a short talk from a UX, tech writing,
 or engineering expert.
-See mini-talk overviews in <a href="https://docs.google.com/document/d/1dOWS8riLNjRKvrtiK-lDLD_CU9ugnQdfDfeSuwJAI8E/edit?usp=sharing">learning on the sprint</a>.</td>
+</td>
 </tr>
 <tr>
 <td>5pm-6pm</td>
@@ -118,7 +116,7 @@ See mini-talk overviews in <a href="https://docs.google.com/document/d/1dOWS8riL
 </tbody>
 </table>
 
-# Kubeflow Doc Sprint - Thursday, July 11
+# Kubeflow Doc Sprint - Tuesday, February 11
 
 <table>
 <thead>
@@ -150,19 +148,19 @@ Review the <a href="https://github.com/orgs/kubeflow/projects/21?fullscreen=true
 </tr>
 <tr>
 <td>12.30pm</td>
-<td>Mini talk 4<br>
-<em><b>UX best practice</b>, by Katie O'Leary</em></td>
+<td>Lightning talk 4<br>
+<em>Details coming soon.</em></td>
 <td>Learning while you sprint: a short talk from a UX, tech writing,
 or engineering expert.
-See mini-talk overviews in <a href="https://docs.google.com/document/d/1dOWS8riLNjRKvrtiK-lDLD_CU9ugnQdfDfeSuwJAI8E/edit?usp=sharing">learning on the sprint</a>.</td>
+</td>
 </tr>
 <tr>
 <td>12.45pm</td>
-<td>Mini talk 5<br>
-<em><b>How to address the reader</b>, by joeliedtke</em></td>
+<td>Lightning talk 5<br>
+<em>Details coming soon.</em></td>
 <td>Learning while you sprint: a short talk from a UX, tech writing,
 or engineering expert.
-See mini-talk overviews in <a href="https://docs.google.com/document/d/1dOWS8riLNjRKvrtiK-lDLD_CU9ugnQdfDfeSuwJAI8E/edit?usp=sharing">learning on the sprint</a>.</td>
+</td>
 </tr>
 <tr>
 <td><strong>1pm</strong></td>
@@ -186,7 +184,7 @@ Review the <a href="https://github.com/orgs/kubeflow/projects/21?fullscreen=true
 </tbody>
 </table>
 
-# Kubeflow Doc Sprint - Friday, July 12
+# Kubeflow Doc Sprint - Wednesday, February 12
 
 <table>
 <thead>
@@ -226,7 +224,7 @@ Review the <a href="https://github.com/orgs/kubeflow/projects/21?fullscreen=true
 <td>Prepare for sprint demos<br>
 <em>(all)</em></td>
 <td>Add your work to this doc, for mentioning during the sprint demos session:
-<a href="https://bit.ly/30uQ8lE">https://bit.ly/30uQ8lE</a>
+(LINK COMING SOON)
 </td>
 </tr>
 <tr>
@@ -238,7 +236,7 @@ Describe further work required.</td>
 </tr>
 <tr>
 <td>4.30pm</td>
-<td>Close of Kubeflow Doc Sprint in Kirkland</td>
+<td>Close of Kubeflow Doc Sprint in Sunnyvale</td>
 <td></td>
 </tr>
 </tbody>
