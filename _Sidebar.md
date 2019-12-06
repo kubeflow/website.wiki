@@ -16,4 +16,4 @@
 
     * [Participants](/kubeflow/website/wiki/Participants-in-the-Kubeflow-Doc-Sprint)
 
-    * [*(Past event) Kubeflow Doc Sprint July 2019*](kubeflow/website/wiki/(Past-event)-Kubeflow-Doc-Sprint-July-2019)
+    * [*(Past event) Kubeflow Doc Sprint July 2019*](/kubeflow/website/wiki/(Past-event)-Kubeflow-Doc-Sprint-July-2019)
