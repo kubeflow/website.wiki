@@ -1,6 +1,6 @@
 Welcome to the Kubeflow Doc Sprint! This is the guide for people participating in the doc sprint.
 
-Complete the [signup form](https://forms.gle/grPdJJb8PGa5EMhb7) to register for
+Complete the signup form (LINK COMING SOON) to register for
 the doc sprint if you haven't already done so.
 
 ## What is a doc sprint?
@@ -83,13 +83,9 @@ If not, you can do it during the sprint:
 
 ## What to work on
 
-You'll build new tutorials and/or fix bugs during the doc sprint:
+You'll build new tutorials and/or fix bugs during the doc sprint. The **[doc-sprint Kanban board](https://github.com/orgs/kubeflow/projects/21?fullscreen=true)** includes issues tagged with the label [doc-sprint](https://github.com/kubeflow/website/labels/doc-sprint).
 
-* **The [doc-sprint Kanban board](https://github.com/orgs/kubeflow/projects/21?fullscreen=true)** includes issues tagged with the label [doc-sprint](https://github.com/kubeflow/website/labels/doc-sprint). The board also includes some *note cards* that haven't yet been analysed to produce individual issues. We'll do that analysis and discussion during the sprint, or you can feel free to start earlier too.
-
-* **The [tutorial wish list (spreadsheet)](https://bit.ly/2G4KjCK)** is a discussion doc from which many of the above issues are drawn. 
-
-Please do add issues or spreadsheet entries in the leadup to the doc sprint. We'll discuss the resulting doc tasks before and during the doc sprint.
+Please do add issues in the leadup to the doc sprint. We'll discuss the resulting doc tasks before and during the doc sprint.
 
 For a more philosophical overview of what to work on, see the [focus areas and goals](/kubeflow/website/wiki/Focus-areas-and-goals) of the doc sprint.
 
@@ -144,9 +140,6 @@ reviews. Tech writing reviewers include:
 
 * sarahmaddox
 * joeliedtke
-* thedriftofwords 
-* alecglassford
-* ccarpentiere (Wednesday only)
 
 If you have any questions, please contact
 [events@kubeflow.org](mailto:events@kubeflow.org) or ask us in the
@@ -156,17 +149,17 @@ If you have any questions, please contact
 ## Sprint demos
 
 Add your work to this doc, for mentioning during the sprint demos session:
-[https://bit.ly/30uQ8lE](https://bit.ly/30uQ8lE)
+(LINK COMING SOON)
 
 ## Quick questions and answers
 
 ### How do I register to take part in the Kubeflow Doc Sprint?
 
-Complete the [signup form](https://forms.gle/grPdJJb8PGa5EMhb7)
+Complete the signup form (LINK COMING SOON)
 
 ### Can I take part remotely?
 
-Yes. You can take part in person at the Google Kirkland offices and/or online.
+Yes. You can take part in person at the Google Sunnyvale offices and/or online.
 
 ### What if I'm not in the US Pacific Time zone?
 
