@@ -9,12 +9,9 @@ before and during the sprint.
 
 The primary goals of the doc sprint are:
 
-+   **Create getting-started guides** for specific platforms. Our wish
-    list already includes Microsoft Azure and OpenShift.
-    Add your requests to the wishlist.
 +   **Build end-to-end tutorials for top use cases**: Kubeflow on prem,
     Kubeflow across hybrid environments, pipelines, and more. Add your ideas to
-    the wishlist.
+    the Kanban board.
 +   **Create how-to and trouble-shooting guides** for those tricky issues
     that require the attention of an expert: authentication, storage,
     hyperparameter tuning, etc. We hope that, by bringing many of the community
@@ -49,7 +46,7 @@ Camaraderie and...
     username will appear as author of your contributions.
 +   **Be part of something big:** We'll write up our results on the
     [Kubeflow blog](https://medium.com/kubeflow).
-+   **Learn while you sprint:** We're planning some mini tutorials from UX
++   **Learn while you sprint:** We're planning some lightning talks from UX
     researchers to help us shine up the way people experience Kubeflow.
     Technical writers will present tips on writing effectively. You'll also be
     able to tap the knowledge of the members of the Kubeflow community who'll
