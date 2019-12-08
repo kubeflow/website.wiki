@@ -9,14 +9,20 @@ before and during the sprint.
 
 The primary goals of the doc sprint are:
 
-+   **Build end-to-end tutorials for top use cases**: Kubeflow on prem,
-    Kubeflow across hybrid environments, pipelines, and more. Add your ideas to
-    the Kanban board.
-+   **Create how-to and trouble-shooting guides** for those tricky issues
-    that require the attention of an expert: authentication, storage,
-    hyperparameter tuning, etc. We hope that, by bringing many of the community
-    members together to focus on the docs, we'll have those experts on tap!
-    authentication, storage, pipelines, Kubeflow on prem, etc.
++   **Describe Kubeflow use cases**. A November analytics study showed that people visited
+    the use cases section of the docs often. People want to know the most common ways of using
+    Kubeflow, and they need to move on from the getting-started guides to indepth tutorials.
+    But the doc ratings showed that people were disappointed with what they found in the use
+    cases section. We need to fill the gaps.
+
++   **Build more end-to-end tutorials**: In a UX study in October, Kubeflow users identified
+    documentation as a top adoption driver, and chose end-to-end tutorials as the area that
+    needs most attention. Add your ideas to the Kanban board.
+
++   **Create trouble-shooting guides** for those tricky issues
+    that require the attention of an expert. By bringing many of the community
+    members together during the doc sprint, we'll have those experts on tap!
+
 +   **Fix bugs.** We're creating a hot list of [bugs to fix during the doc sprint](https://github.com/kubeflow/website/issues?label%3Adoc-sprint). If you spot a bug in the docs, [log an issue
     now](https://github.com/kubeflow/website/issues)! Include a comment that
     you think this is a good candidate for the doc sprint.
