@@ -52,6 +52,8 @@ Camaraderie and...
     username will appear as author of your contributions.
 +   **Be part of something big:** We'll write up our results on the
     [Kubeflow blog](https://medium.com/kubeflow).
++   **Talk to Kubeflow community members:** A doc sprint is a great way
+    of bringing the community together, in the same room and online.
 +   **Learn while you sprint:** We're planning some lightning talks from UX
     researchers to help us shine up the way people experience Kubeflow.
     Technical writers will present tips on writing effectively. You'll also be
