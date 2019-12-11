@@ -7,7 +7,7 @@ can join us at the Google office in Sunnyvale or work remotely from anywhere.
 ## Date and place
 
 When: **February 10-12, 2020** (three days, Monday to Wednesday). <br>
-Where: **Google's offices in [Sunnyvale, CA](https://goo.gl/maps/HaPo3tkCL5p94tnH9)** and **online** (from your computer, anywhere).<br>
+Where: **Google's offices in [Sunnyvale, CA](https://goo.gl/maps/evLnPSe1HpgQvLjL8)** and **online** (from your computer, anywhere).<br>
 Who: **You!** Kubeflow community, engineers, tech writers, product managers, UX researchers, designers, ...
 
 ## Agenda
