@@ -20,7 +20,8 @@ Take a look at the day-by-day [agenda](/kubeflow/website/wiki/Agenda-for-Kubeflo
 
 ## Signup
 
-Complete the registration form (LINK COMING SOON) to let us know you're interested.
+Complete the [doc sprint registration form](https://forms.gle/XeY2TjM5MT1pb6mV7) to let us
+know you're interested.
 
 In a doc sprint, every day is launch day. So join us at the Kubeflow Doc Sprint if you can!
 
