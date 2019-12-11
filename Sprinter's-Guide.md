@@ -1,7 +1,7 @@
 Welcome to the Kubeflow Doc Sprint! This is the guide for people participating in the doc sprint.
 
-Complete the signup form (LINK COMING SOON) to register for
-the doc sprint if you haven't already done so.
+Complete the [doc sprint registration form](https://forms.gle/XeY2TjM5MT1pb6mV7) 
+if you haven't already done so.
 
 ## What is a doc sprint?
 
@@ -157,7 +157,7 @@ Add your work to this doc, for mentioning during the sprint demos session:
 
 ### How do I register to take part in the Kubeflow Doc Sprint?
 
-Complete the signup form (LINK COMING SOON)
+Complete the [doc sprint registration form](https://forms.gle/XeY2TjM5MT1pb6mV7).
 
 ### Can I take part remotely?
 
