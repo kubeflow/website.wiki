@@ -17,5 +17,3 @@
     * [*(Past event) Kubeflow Doc Sprint July 2019*](/kubeflow/website/wiki/(Past-event)-Kubeflow-Doc-Sprint-July-2019)
 
 * [*(Past event) Kubeflow Doc Fixit at Write the Docs AU 2019*](https://github.com/kubeflow/website/wiki/Kubeflow-Doc-Fixit-at-Write-the-Docs-AU-2019)
-
-* [Quick guide to working with a GitHub repo](/kubeflow/website/wiki/Quick-guide-to-working-with-a-GitHub-repo)
