@@ -79,7 +79,7 @@ If not, you can do it during the sprint:
     and code _cells_ on the same page. The page is interactive, in that you can
     run the code cells and see the results displayed on the page. If you have
     edit rights to the page, you can also update the text and code cells.
-* Join the **#doc-sprint** channel in the [Kubeflow Slack workspace](https://join.slack.com/t/kubeflow/shared_invite/enQtNDg5MTM4NTQyNjczLWUyZGI1ZmExZWExYWY4YzlkOWI4NjljNjJhZjhjMjEwNGFjNmVkNjg2NTg4M2I0ZTM5NDExZWI5YTIyMzVmNzM), so that you can chat to other sprinters.
+* Join the **#doc-sprint** channel in the [Kubeflow Slack workspace](https://join.slack.com/t/kubeflow/shared_invite/enQtNDg5MTM4NTQyNjczLTdkNTVhMjg1ZTExOWI0N2QyYTQ2MTIzNTJjMWRiOTFjOGRlZWEzODc1NzMwNTMwM2EzNjY1MTFhODczNjk4MTk), so that you can chat to other sprinters.
 
 ## What to work on
 
@@ -103,9 +103,8 @@ Here are some useful guides to updating the docs:
         changes locally as you type.
     +   Information about the documentation theme and styles.
 
-+   The wiki offers a
-    [quick guide to working with a GitHub repo](/kubeflow/website/wiki/Quick-guide-to-working-with-a-GitHub-repo),
-    for people who don't use git or GitHub often.
++   The
+    [quick guide to working with a GitHub repo](https://github.com/kubeflow/website/blob/master/quick-github-guide.md) is useful if you who don't often use Git or GitHub.
 
 +   Templates:
 
@@ -122,7 +121,7 @@ Here are some useful guides to updating the docs:
 ## Talking to each other
 
 * Live in the room and over video conference
-* In [Kubeflow Slack](https://join.slack.com/t/kubeflow/shared_invite/enQtNDg5MTM4NTQyNjczLWUyZGI1ZmExZWExYWY4YzlkOWI4NjljNjJhZjhjMjEwNGFjNmVkNjg2NTg4M2I0ZTM5NDExZWI5YTIyMzVmNzM): **#doc-sprint**
+* In [Kubeflow Slack](https://join.slack.com/t/kubeflow/shared_invite/enQtNDg5MTM4NTQyNjczLTdkNTVhMjg1ZTExOWI0N2QyYTQ2MTIzNTJjMWRiOTFjOGRlZWEzODc1NzMwNTMwM2EzNjY1MTFhODczNjk4MTk): **#doc-sprint**
 * Comments on issues and PRs
 
 Remember:
@@ -146,7 +145,7 @@ reviews. Tech writing reviewers include:
 If you have any questions, please contact
 [events@kubeflow.org](mailto:events@kubeflow.org) or ask us in the
 **#doc-sprint** channel in the
-[Kubeflow Slack workspace](https://join.slack.com/t/kubeflow/shared_invite/enQtNDg5MTM4NTQyNjczLWUyZGI1ZmExZWExYWY4YzlkOWI4NjljNjJhZjhjMjEwNGFjNmVkNjg2NTg4M2I0ZTM5NDExZWI5YTIyMzVmNzM).
+[Kubeflow Slack workspace](https://join.slack.com/t/kubeflow/shared_invite/enQtNDg5MTM4NTQyNjczLTdkNTVhMjg1ZTExOWI0N2QyYTQ2MTIzNTJjMWRiOTFjOGRlZWEzODc1NzMwNTMwM2EzNjY1MTFhODczNjk4MTk).
 
 ## Sprint demos
 
@@ -171,7 +170,7 @@ to see if you can join one of the online calls. Even if the call times don't
 suit you, sign up and let us know you're taking part and we'll make sure you
 have work to do. Join the **#doc-sprint** channel in the Kubeflow Slack
 workspace
-([invitation to Kubeflow Slack](https://join.slack.com/t/kubeflow/shared_invite/enQtNDg5MTM4NTQyNjczLWUyZGI1ZmExZWExYWY4YzlkOWI4NjljNjJhZjhjMjEwNGFjNmVkNjg2NTg4M2I0ZTM5NDExZWI5YTIyMzVmNzM))
+([invitation to Kubeflow Slack](https://join.slack.com/t/kubeflow/shared_invite/enQtNDg5MTM4NTQyNjczLTdkNTVhMjg1ZTExOWI0N2QyYTQ2MTIzNTJjMWRiOTFjOGRlZWEzODc1NzMwNTMwM2EzNjY1MTFhODczNjk4MTk))
 to chat with other sprinters about your progress and any roadblocks you may
 encounter. 
 
