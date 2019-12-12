@@ -15,3 +15,8 @@ These are the people taking part in the [Kubeflow Doc Sprint, February 2020](/ku
 | @amygdala          | Google       | dev of KF components + examples, technical writing |
 | kaitoii11          | Hewlett Packard Enterprise | Technical writing |
 | Elvira Dzhuraeva   | Cisco        | Product management |
+| NikeNano           | Self         | Development of Kubeflow components and features |
+| Sascha Heyer       | Io Annotator | Development of Kubeflow components and features |
+| kbhawkey           | Self         | technical writing, user experience, tools |
+| Maggie Lynn        | Google       | User experience (UX) research or design |
+| Vijayakumar Ramdoss | Dell        | Development of Kubeflow components and features |
