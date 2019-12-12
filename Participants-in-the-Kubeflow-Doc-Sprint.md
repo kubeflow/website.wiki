@@ -7,3 +7,11 @@ These are the people taking part in the [Kubeflow Doc Sprint, February 2020](/ku
 | sarahmaddox        | Google       | Technical writing |
 | Thea Lamkin        | Google       | Documenting community/governance processes |
 | joeliedtke         | Google       | Technical writing |
+| Josh Bottum        | Arrikto      | Product Management and a free t-shirt |
+| Chad               | Red Hat      | Development of Kubeflow components and features |
+| Sergio Villani     | Google       | Development of Kubeflow components and features |
+| Zhenghui Wang      | Google       | Development of Kubeflow components and features |
+| beatgeek           | CBS Interactive | Development of Kubeflow components and features |
+| @amygdala          | Google       | dev of KF components + examples, technical writing |
+| kaitoii11          | Hewlett Packard Enterprise | Technical writing |
+| Elvira Dzhuraeva   | Cisco        | Product management |
