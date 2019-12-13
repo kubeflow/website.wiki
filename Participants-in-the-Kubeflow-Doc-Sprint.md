@@ -20,3 +20,8 @@ These are the people taking part in the [Kubeflow Doc Sprint, February 2020](/ku
 | kbhawkey           | Self         | technical writing, user experience, tools |
 | Maggie Lynn        | Google       | User experience (UX) research or design |
 | Vijayakumar Ramdoss | Dell        | Development of Kubeflow components and features |
+| dagondagon666      | Self         | Development of Kubeflow components and features |
+| numerology         | Google       | Development of Kubeflow components and features |
+| Richard            | Google       | |
+| kunming            | Google       | Technical writing |
+
