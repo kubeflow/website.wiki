@@ -24,4 +24,6 @@ These are the people taking part in the [Kubeflow Doc Sprint, February 2020](/ku
 | numerology         | Google       | Development of Kubeflow components and features |
 | Richard            | Google       | |
 | kunming            | Google       | Technical writing |
-
+| Jeremy Lewi        | Google       | Development of Kubeflow components and features |
+| IreneGi            | Google       | Development of Kubeflow components and features |
+| Stefano Fioravanzo | Arrikto      | Development of Kubeflow components and features |
