@@ -27,3 +27,5 @@ These are the people taking part in the [Kubeflow Doc Sprint, February 2020](/ku
 | Jeremy Lewi        | Google       | Development of Kubeflow components and features |
 | IreneGi            | Google       | Development of Kubeflow components and features |
 | Stefano Fioravanzo | Arrikto      | Development of Kubeflow components and features |
+| Adarsh Shah        | shahadarsh.com | Development of Kubeflow components and features |
+| Shanmuga Sivapragasam | Self      | Development of Kubeflow components and features |
