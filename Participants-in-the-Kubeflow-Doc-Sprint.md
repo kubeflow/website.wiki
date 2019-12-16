@@ -31,3 +31,8 @@ These are the people taking part in the [Kubeflow Doc Sprint, February 2020](/ku
 | Shanmuga Sivapragasam | Self      | Development of Kubeflow components and features |
 | Chethan UK         | Self         | Development of Kubeflow components and features |
 | Craig Simms        | Google       | Technical writing |
+| Ryan               | Self         | Development of Kubeflow components and features |
+| Anagha             | Self         | Technical writing |
+| Elizaveta Reviakina | TeamDev     | Technical writing |
+| Fernando Diaz      | Self         | Development of Kubeflow components and features |
+| borool             | Self         | Technical writing |
