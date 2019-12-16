@@ -30,3 +30,4 @@ These are the people taking part in the [Kubeflow Doc Sprint, February 2020](/ku
 | Adarsh Shah        | shahadarsh.com | Development of Kubeflow components and features |
 | Shanmuga Sivapragasam | Self      | Development of Kubeflow components and features |
 | Chethan UK         | Self         | Development of Kubeflow components and features |
+| Craig Simms        | Google       | Technical writing |
