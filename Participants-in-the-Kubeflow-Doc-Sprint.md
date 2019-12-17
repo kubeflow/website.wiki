@@ -36,3 +36,4 @@ These are the people taking part in the [Kubeflow Doc Sprint, February 2020](/ku
 | Elizaveta Reviakina | TeamDev     | Technical writing |
 | Fernando Diaz      | Self         | Development of Kubeflow components and features |
 | borool             | Self         | Technical writing |
+| otaviocv           | Self         | Development of Kubeflow components and features |
