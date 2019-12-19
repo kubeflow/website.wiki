@@ -37,3 +37,5 @@ These are the people taking part in the [Kubeflow Doc Sprint, February 2020](/ku
 | Fernando Diaz      | Self         | Development of Kubeflow components and features |
 | borool             | Self         | Technical writing |
 | otaviocv           | Self         | Development of Kubeflow components and features |
+| Md Zannatul Ferdous | Intelligent Machines Limited | Development of Kubeflow components and features |
+| Vaibhav Singh      | Google       | Development of Kubeflow components and features |
