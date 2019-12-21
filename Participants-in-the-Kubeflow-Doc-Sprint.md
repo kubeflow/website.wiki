@@ -39,3 +39,5 @@ These are the people taking part in the [Kubeflow Doc Sprint, February 2020](/ku
 | otaviocv           | Self         | Development of Kubeflow components and features |
 | Md Zannatul Ferdous | Intelligent Machines Limited | Development of Kubeflow components and features |
 | Vaibhav Singh      | Google       | Development of Kubeflow components and features |
+| Renmin Gu          | Google       | Supporting the Kubeflow Doc Sprint to make better documentation |
+| SaschaDittmann     | Microsoft Deutschland GmbH | Technical writing |
