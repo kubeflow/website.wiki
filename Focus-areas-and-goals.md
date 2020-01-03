@@ -27,7 +27,121 @@ The primary goals of the doc sprint are:
     now](https://github.com/kubeflow/website/issues)! Include a comment that
     you think this is a good candidate for the doc sprint.
 
-FAQ:
+## A classification of some of the tasks
+
+Sometimes it helps to put tasks in buckets. So here's a classification of some
+of the tasks to tackle during the doc sprint:
+
++   Create end-to-end tutorials: 
+
+    +   Create a getting-started guide for OpenShift -
+        [@vpavlin](https://github.com/vpavlin) will take this one on for the
+        doc sprint!
+        [https://github.com/kubeflow/website/issues/33](https://github.com/kubeflow/website/issues/33)
+    +   Pipelines: Create a pipeline-oriented hyperparameter tuning
+        (Katib) tutorial
+        [https://github.com/kubeflow/website/issues/738](https://github.com/kubeflow/website/issues/738)
+    +   Pipelines: Document how to set up scheduled pipelines that can
+        read a sliding window of data:
+        [https://github.com/kubeflow/website/issues/996](https://github.com/kubeflow/website/issues/996)
+
+    +   Pipelines: Create a tutorial that uses components for Dataflow,
+        AI Platform training and prediction:
+        [https://github.com/kubeflow/website/issues/886](https://github.com/kubeflow/website/issues/886)
+
+    +   Microsoft Azure Pipelines: Create End-to-end MNIST/ML Pipeline
+        tutorial on Azure:
+        [https://github.com/kubeflow/website/issues/880](https://github.com/kubeflow/website/issues/880)
+    +   A tutorial on serving using Cloud Run:
+        [https://github.com/kubeflow/website/issues/755](https://github.com/kubeflow/website/issues/755)
+    +   Pipelines: Create a tutorial that uses pre-built component(s)
+        for a common ML workflow:
+        [https://github.com/kubeflow/website/issues/639](https://github.com/kubeflow/website/issues/639)
+    +   Pipelines: Create a minimal usage example for the Kubeflow
+        Pipelines API
+        [https://github.com/kubeflow/website/issues/734](https://github.com/kubeflow/website/issues/734)
+
++   Improve the docs for some of the Kubeflow components:
+
+    +   Add a doc for running TensorBoard:
+        [https://github.com/kubeflow/website/issues/208](https://github.com/kubeflow/website/issues/208)
+    +   Expand the KFServing docs:
+        [https://github.com/kubeflow/website/issues/1412](https://github.com/kubeflow/website/issues/1412)
+    +   Update NVIDIA TensorRT Inference Server document for kustomize -
+        sample YAML supplied on issue:
+        [https://github.com/kubeflow/website/issues/959](https://github.com/kubeflow/website/issues/959)
+    +   Create docs for XGBoost operator:
+        [https://github.com/kubeflow/website/issues/866](https://github.com/kubeflow/website/issues/866)
+
++   Test and fix the Microk8s/Multipass installation process - see 3 issues: 
+
+    +   [https://github.com/kubeflow/website/issues/1187](https://github.com/kubeflow/website/issues/1187);
+
+    +   [https://github.com/kubeflow/website/issues/1163](https://github.com/kubeflow/website/issues/1163);
+
+    +   [https://github.com/kubeflow/website/issues/1113](https://github.com/kubeflow/website/issues/1113)
+
++   Microsoft Azure:
+
+    +   Microsoft Azure: Kubeflow installation guide needs attention:
+        [https://github.com/kubeflow/website/issues/1019](https://github.com/kubeflow/website/issues/1019)
+    +   Microsoft Azure: Test the Azure end-to-end example for Kubeflow
+        1.0:
+        [https://www.kubeflow.org/docs/azure/azureendtoend/](https://www.kubeflow.org/docs/azure/azureendtoend/)
+        (no issue created yet)
+
++   AWS:
+
+    +   AWS auth and TLS:
+        [https://github.com/kubeflow/website/issues/1435](https://github.com/kubeflow/website/issues/1435)
+    +   AWS: doc still refers to ksonnet:
+        [https://github.com/kubeflow/website/issues/1223](https://github.com/kubeflow/website/issues/1223)
+    +   AWS: document manual steps for ASG/EC2 deletion:
+        [https://github.com/kubeflow/website/issues/851](https://github.com/kubeflow/website/issues/851)
+
+    +   AWS: Add explanation of IAM prerequisites
+        [https://github.com/kubeflow/website/issues/836](https://github.com/kubeflow/website/issues/836)
+    +   AWS: TensorFlow Serving: "Sending prediction request" does not work: 
+
+        +   [https://github.com/kubeflow/website/issues/727](https://github.com/kubeflow/website/issues/727)
+        +   [https://github.com/kubeflow/website/issues/725](https://github.com/kubeflow/website/issues/725)
+
++   GCP: Test and fix the docs on using your own domain:
+    [https://github.com/kubeflow/website/issues/1166](https://github.com/kubeflow/website/issues/1166)
++   Advanced config:
+
+    +   RBAC:
+        [https://github.com/kubeflow/website/issues/1427](https://github.com/kubeflow/website/issues/1427)
+    +   PodDefault:
+        [https://github.com/kubeflow/website/issues/1423](https://github.com/kubeflow/website/issues/1423)
+    +   Add a KfDef reference guide:
+        [https://github.com/kubeflow/website/issues/1442](https://github.com/kubeflow/website/issues/1442)
+
++   Create an FAQ page and answer [these
+    questions](https://github.com/kubeflow/website/labels/faq).
++   Create some
+    [diagrams](https://github.com/kubeflow/website/issues?utf8=%E2%9C%93&q=is%3Aopen+label%3Adoc-sprint+diagram).
++   Here's a small issue for those interested in website UI improvements:
+    [https://github.com/kubeflow/website/issues/1211](https://github.com/kubeflow/website/issues/1211)
++   Clarify Pipelines run triggers:
+    [https://github.com/kubeflow/website/issues/746](https://github.com/kubeflow/website/issues/746)
++   Do some analysis and tidying up: 
+
+    +   Update the list of samples and indicate which Kubeflow
+        version each sample supports:
+        [https://github.com/kubeflow/website/issues/1316](https://github.com/kubeflow/website/issues/1316)
+    +   Pipelines: Update SDK references to point to the generated docs
+        on Read The Docs
+        [https://github.com/kubeflow/website/issues/819](https://github.com/kubeflow/website/issues/819)
+    +   Move info about IAP and TFServing to the docs website
+        [https://github.com/kubeflow/website/issues/240](https://github.com/kubeflow/website/issues/240)
+
++   Codelab: Update the GitHub Issue Summarization codelab to use kustomize
+    instead of ksonnet:
+    [https://github.com/kubeflow/website/issues/871](https://github.com/kubeflow/website/issues/871)
+
+
+## FAQ
 
 +   _Can the tutorial be in a Jupyter notebook?_ Yes! We'll add a doc
     introducing the notebook and telling people how to
