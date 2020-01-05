@@ -44,3 +44,4 @@ These are the people taking part in the [Kubeflow Doc Sprint, February 2020](/ku
 | maestrofx/Franheit | Self         | I chose two: [1] Technical Writing, [2] Product Mgmt |
 | theofpa            | Self         | Technical writing |
 | Ravishankar Sivasubramaniam | Self | Development of Kubeflow components and features |
+| Swikar Patel       | Self         | Development of Kubeflow components and features |
