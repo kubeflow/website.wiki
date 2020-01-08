@@ -45,3 +45,5 @@ These are the people taking part in the [Kubeflow Doc Sprint, February 2020](/ku
 | theofpa            | Self         | Technical writing |
 | Ravishankar Sivasubramaniam | Self | Development of Kubeflow components and features |
 | Swikar Patel       | Self         | Development of Kubeflow components and features |
+| Pratixa Joshi      | Anno.ai      | Development of Kubeflow components and features |
+| Jiaxin Shan (@jeffwan) | AWS      | Development of Kubeflow components and features |
