@@ -47,3 +47,5 @@ These are the people taking part in the [Kubeflow Doc Sprint, February 2020](/ku
 | Swikar Patel       | Self         | Development of Kubeflow components and features |
 | Pratixa Joshi      | Anno.ai      | Development of Kubeflow components and features |
 | Jiaxin Shan (@jeffwan) | AWS      | Development of Kubeflow components and features |
+| Eterna2            | Self         | Development of Kubeflow components and features |
+| Karthic Rao        | Dgraph Labs  | Developing and documenting Kubeflow examples |
