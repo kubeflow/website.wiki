@@ -41,7 +41,7 @@ These are the people taking part in the [Kubeflow Doc Sprint, February 2020](/ku
 | Vaibhav Singh      | Google       | Development of Kubeflow components and features |
 | Renmin Gu          | Google       | Supporting the Kubeflow Doc Sprint to make better documentation |
 | SaschaDittmann     | Microsoft Deutschland GmbH | Technical writing |
-| maestrofx/Franheit | Self         | I chose two: [1] Technical Writing, [2] Product Mgmt |
+| Franheit Sangapta M (@maestrofx) | Self         | I chose two: [1] Technical Writing, [2] Product Mgmt |
 | theofpa            | Self         | Technical writing |
 | Ravishankar Sivasubramaniam | Self | Development of Kubeflow components and features |
 | Swikar Patel       | Self         | Development of Kubeflow components and features |
@@ -49,3 +49,4 @@ These are the people taking part in the [Kubeflow Doc Sprint, February 2020](/ku
 | Jiaxin Shan (@jeffwan) | AWS      | Development of Kubeflow components and features |
 | Eterna2            | Self         | Development of Kubeflow components and features |
 | Karthic Rao        | Dgraph Labs  | Developing and documenting Kubeflow examples |
+| lucheeseng827      | Self         | Technical writing |
