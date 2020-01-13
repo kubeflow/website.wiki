@@ -50,3 +50,4 @@ These are the people taking part in the [Kubeflow Doc Sprint, February 2020](/ku
 | Eterna2            | Self         | Development of Kubeflow components and features |
 | Karthic Rao        | Dgraph Labs  | Developing and documenting Kubeflow examples |
 | lucheeseng827      | Self         | Technical writing |
+| paveldournov       | Google       | Development of Kubeflow components and features |
