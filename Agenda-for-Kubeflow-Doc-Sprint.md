@@ -44,7 +44,7 @@ Notes:
 <td>9.45am</td>
 <td>Sprint introductions (timezone 1)<br>
 <em>(sarahmaddox)</em></td>
-<td></td>
+<td><a href="https://docs.google.com/presentation/d/1sc2Mh94Scl5Yx63Ne0AhhwWpc3Ow8GjapBnDjvD1xok/edit#slide=id.g50ff2cd440_0_0">Deck</a></td>
 </tr>
 <tr>
 <td>10am</td>
@@ -97,7 +97,7 @@ or engineering expert.
 <td>4.15pm</td>
 <td>Sprint introductions and a quick look at the doc sprint Kanban board<br>
 <em>(sarahmaddox)</em></td>
-<td></td>
+<td><a href="https://docs.google.com/presentation/d/1sc2Mh94Scl5Yx63Ne0AhhwWpc3Ow8GjapBnDjvD1xok/edit#slide=id.g50ff2cd440_0_0">Deck</a></td>
 </tr>
 
 <tr>
