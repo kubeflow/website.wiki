@@ -113,7 +113,7 @@ of the tasks to tackle during the doc sprint:
 +   Advanced config:
 
     +   Explain the usage of Istio within Kubeflow: 
-       [https://github.com/kubeflow/website/issues/1532] (https://github.com/kubeflow/website/issues/1532)
+        [https://github.com/kubeflow/website/issues/1532](https://github.com/kubeflow/website/issues/1532)
     +   RBAC:
         [https://github.com/kubeflow/website/issues/1427](https://github.com/kubeflow/website/issues/1427)
     +   PodDefault:
