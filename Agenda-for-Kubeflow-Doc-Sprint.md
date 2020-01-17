@@ -14,8 +14,8 @@ Notes:
 
 # Summary of agenda
 
-+   Monday February 10: Welcome; docs/code development; learning sessions.
-+   Tuesday February 11: Sprint updates; docs/code development; learning sessions.
++   Monday February 10: Welcome; docs/code development; lightning talks.
++   Tuesday February 11: Sprint updates; docs/code development; lightning talks.
 +   Wednesday February 12: Docs/code development; sprint demos.
 
 # Kubeflow Doc Sprint - Monday, February 10, 2020
@@ -62,18 +62,16 @@ Choose partners or working groups.</td>
 </tr>
 <tr>
 <td>12.30pm</td>
-<td>Lightning talk 1<br>
+<td>Lightning talk: <b>Tech writer joeliedtke</b><br>
 <em>Details coming soon.</em></td>
-<td>Learning while you sprint: a short talk from a UX, tech writing,
-or engineering expert.
+<td>A short talk on tech writing best practices.
 </td>
 </tr>
 <tr>
 <td>12.45pm</td>
-<td>Lightning talk 2<br>
+<td>Lightning talk: <b>UX researcher Maggie Lynn</b><br>
 <em>Details coming soon.</em></td>
-<td>Learning while you sprint: a short talk from a UX, tech writing,
-or engineering expert.
+<td>A short talk on best practices in user experience design.
 </td>
 </tr>
 <tr>
@@ -98,15 +96,6 @@ or engineering expert.
 <td>Sprint introductions and a quick look at the doc sprint Kanban board<br>
 <em>(sarahmaddox)</em></td>
 <td><a href="https://docs.google.com/presentation/d/1sc2Mh94Scl5Yx63Ne0AhhwWpc3Ow8GjapBnDjvD1xok/edit#slide=id.g50ff2cd440_0_0">Deck</a></td>
-</tr>
-
-<tr>
-<td>4.30pm</td>
-<td>Lightning talk 3<br>
-<em>Details coming soon.</em></td>
-<td>Learning while you sprint: a short talk from a UX, tech writing,
-or engineering expert.
-</td>
 </tr>
 <tr>
 <td>5pm-6pm</td>
@@ -148,18 +137,16 @@ Review the <a href="https://github.com/orgs/kubeflow/projects/21?fullscreen=true
 </tr>
 <tr>
 <td>12.30pm</td>
-<td>Lightning talk 4<br>
+<td>Lightning talk: <b>Tech writer Craig Simms</b><br>
 <em>Details coming soon.</em></td>
-<td>Learning while you sprint: a short talk from a UX, tech writing,
-or engineering expert.
+<td>A short talk on tech writing best practices.
 </td>
 </tr>
 <tr>
 <td>12.45pm</td>
-<td>Lightning talk 5<br>
+<td>Lightning talk: <b>Tech writer Dave Shevitz</b><br>
 <em>Details coming soon.</em></td>
-<td>Learning while you sprint: a short talk from a UX, tech writing,
-or engineering expert.
+<td>A short talk on tech writing best practices.
 </td>
 </tr>
 <tr>
