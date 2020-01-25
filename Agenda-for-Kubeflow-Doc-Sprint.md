@@ -63,14 +63,14 @@ Choose partners or working groups.</td>
 <tr>
 <td>12.30pm</td>
 <td>Lightning talk: <b>Tech writer joeliedtke</b><br>
-<em>Details coming soon.</em></td>
+<em>Understanding points of view in engineering docs.</em></td>
 <td>A short talk on tech writing best practices.
 </td>
 </tr>
 <tr>
 <td>12.45pm</td>
 <td>Lightning talk: <b>UX researcher Maggie Lynn</b><br>
-<em>Details coming soon.</em></td>
+<em>The getting started experience.</em></td>
 <td>A short talk on best practices in user experience design.
 </td>
 </tr>
@@ -138,14 +138,14 @@ Review the <a href="https://github.com/orgs/kubeflow/projects/21?fullscreen=true
 <tr>
 <td>12.30pm</td>
 <td>Lightning talk: <b>Tech writer Craig Simms</b><br>
-<em>Details coming soon.</em></td>
+<em>How to cheat at technical writing.</em></td>
 <td>A short talk on tech writing best practices.
 </td>
 </tr>
 <tr>
 <td>12.45pm</td>
 <td>Lightning talk: <b>Tech writer Dave Shevitz</b><br>
-<em>Details coming soon.</em></td>
+<em>You got started. Now what?.</em></td>
 <td>A short talk on tech writing best practices.
 </td>
 </tr>
