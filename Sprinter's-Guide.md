@@ -137,10 +137,11 @@ be in the
 [kubeflow/website OWNERS file](https://github.com/kubeflow/website/blob/master/OWNERS).
 
 During the sprint we'll have tech writers and co-sprinters on hand to help with
-reviews. Tech writing reviewers include:
+reviews. The tech writing reviewers are:
 
-* sarahmaddox
 * joeliedtke
+* sarahmaddox
+* simmscg
 
 If you have any questions, please contact
 [events@kubeflow.org](mailto:events@kubeflow.org) or ask us in the
