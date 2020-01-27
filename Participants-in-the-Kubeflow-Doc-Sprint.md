@@ -53,3 +53,4 @@ These are the people taking part in the [Kubeflow Doc Sprint, February 2020](/ku
 | paveldournov       | Google       | Development of Kubeflow components and features |
 | Joey (shuesc1)     | Google       | Technical writing |
 | Animesh Singh      | IBM          | Product management |
+| Richard            | Self         | Technical writing |
