@@ -54,3 +54,4 @@ These are the people taking part in the [Kubeflow Doc Sprint, February 2020](/ku
 | Joey (shuesc1)     | Google       | Technical writing |
 | Animesh Singh      | IBM          | Product management |
 | Richard            | Self         | Technical writing |
+| Gaurav Karnataki   | Google       | User experience (UX) research or design |
