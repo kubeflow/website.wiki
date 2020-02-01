@@ -57,3 +57,5 @@ These are the people taking part in the [Kubeflow Doc Sprint, February 2020](/ku
 | Gaurav Karnataki   | Google       | User experience (UX) research or design |
 | OfficePop          | Self         | Technical writing |
 | Jane Man           | IBM          | Development of Kubeflow components and features |
+| aikidave           | Google       | Technical writing |
+| Abhishek Gupta     | Google       | Development of Kubeflow components and features |
