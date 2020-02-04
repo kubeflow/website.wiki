@@ -59,3 +59,5 @@ These are the people taking part in the [Kubeflow Doc Sprint, February 2020](/ku
 | Jane Man           | IBM          | Development of Kubeflow components and features |
 | aikidave           | Google       | Technical writing |
 | Abhishek Gupta     | Google       | Development of Kubeflow components and features |
+| Yonel Rodolfo Hidalgo Vargas | Northstar Technologies | Development of Kubeflow components and features |
+| William Horton     | Compass      | Development of Kubeflow components and features |
