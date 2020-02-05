@@ -13,23 +13,58 @@ The primary goals of the doc sprint are:
     the use cases section of the docs often. People want to know the most common ways of using
     Kubeflow, and they need to move on from the getting-started guides to indepth tutorials.
     But the doc ratings showed that people were disappointed with what they found in the use
-    cases section. We need to fill the gaps.
+    cases section. We need to fill the gaps. See issue 
+    [#1596](https://github.com/kubeflow/website/issues/1596) for further details.
 
 +   **Build more end-to-end tutorials**: In a UX study in October, Kubeflow users identified
     documentation as a top adoption driver, and chose end-to-end tutorials as the area that
-    needs most attention. Add your ideas to the Kanban board.
+    needs most attention. We ran a docs survey in January to get more info.
+
+    Feedback from the January docs survey gives us some good tasks to work on:
+
+    +   Many respondents in the January docs survey found that the code
+        samples are out of date or that they cause errors and thus cannot be
+        completed. Yet, most users (54.5%) said that they think the most valuable
+        type of docs are _code samples with related tutorials_. (Next most valuable
+        were installation/config guides at 27.3%.) So, a very good exercise for the
+        doc sprint is to **choose an existing tutorial and test it, then update the
+        code and docs accordingly**. (Note that some Kubeflow examples have a
+        related doc while others exist only in the kubeflow/samples repository.
+        Both types are good candidates for the doc sprint.) 
+    +   The survey results show that the most helpful type of tutorial is
+        "_end-to-end training and serving of a particular model type (for example,
+        image recognition / NLP / recommendation)_" (36.4%). For the doc sprint,
+        you can either **develop and document a new sample for a model type, or
+        test an existing sample and document it accordingly**.
+    +   From the survey results, the second-most helpful type of tutorial is
+        "_end-to-end deployment of Kubeflow on a particular platform (for example,
+        AWS / GCP / local machine)_" (27.3%). So a good exercise for the doc sprint
+        is to **choose an existing deployment guide and test it, then update the
+        code and docs accordingly**. In particular, on-premises and desktop/server
+        guides need testing and fixing.
+    +   From the survey results, another helpful type of tutorial is
+        "**end-to-end experimentation in a notebook, then moving to K8s for
+        production**" (13/6%). We've heard from users in the survey and in other
+        forums that this is a gap that needs filling.
+
+    If you choose one of the above tasks: Check the Kanban board to see if there's
+    already an issue raised for your chosen tutorial. If not, raise one. Assign the
+    issue to yourself (or comment on the issue that you'll take it.)
 
 +   **Create trouble-shooting guides** for those tricky issues
     that require the attention of an expert. By bringing many of the community
     members together during the doc sprint, we'll have those experts on tap!
 
-+   **Fix bugs.** We're creating a hot list of [bugs to fix during the doc sprint](https://github.com/kubeflow/website/issues?label%3Adoc-sprint). If you spot a bug in the docs, [log an issue
-    now](https://github.com/kubeflow/website/issues)! Include a comment that
-    you think this is a good candidate for the doc sprint.
++   **Fix bugs.** We're creating a hot list of [
+    bugs to fix during the doc sprint](https://github.com/kubeflow/website/issues?label%3Adoc-sprint). 
+    If you spot a bug in the docs, [log an
+    issue](https://github.com/kubeflow/website/issues)! Include a comment that
+    you think this is a good candidate for the doc sprint. Assign it to yourself
+    if you'd like to tackle it.
 
-## A classification of some of the tasks
+## A classification of *some* of the tasks
 
-Sometimes it helps to put tasks in buckets. So here's a classification of some
+Sometimes it helps to put tasks in buckets. So here's a classification of *some*
 of the tasks to tackle during the doc sprint:
 
 +   Create end-to-end tutorials: 
