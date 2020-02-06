@@ -62,3 +62,4 @@ These are the people taking part in the [Kubeflow Doc Sprint, February 2020](/ku
 | Yonel Rodolfo Hidalgo Vargas | Northstar Technologies | Development of Kubeflow components and features |
 | William Horton     | Compass      | Development of Kubeflow components and features |
 | Swikar Patel       | Self         | Development of Kubeflow components and features |
+| Václav Pavlín      | Red Hat      | Development of Kubeflow components and features |
