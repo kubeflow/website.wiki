@@ -210,14 +210,14 @@ Review the <a href="https://github.com/orgs/kubeflow/projects/21?fullscreen=true
 <td>2pm</td>
 <td>Prepare for sprint demos<br>
 <em>(all)</em></td>
-<td>Add your work to [the demo doc](https://bit.ly/2w30gYT), for mentioning during the sprint demos session.
+<td>Add your work to <a href="https://bit.ly/2w30gYT">the demo doc</a> for mentioning during the sprint demos session.
 </td>
 </tr>
 <tr>
 <td>3pm</td>
 <td><strong>SPRINT DEMOS</strong><br>
 <em>(all) </em></td>
-<td>We'll present projects from [the demo doc](https://bit.ly/2w30gYT),
+<td>We'll present projects from <a href="https://bit.ly/2w30gYT">the demo doc</a>,
 to demonstrate what we've achieved and
 describe further work required.</td>
 </tr>
