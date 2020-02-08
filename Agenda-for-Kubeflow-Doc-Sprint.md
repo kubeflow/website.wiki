@@ -145,7 +145,7 @@ Review the <a href="https://github.com/orgs/kubeflow/projects/21?fullscreen=true
 <tr>
 <td>12.45pm</td>
 <td>Lightning talk: <b>Tech writer Dave Shevitz</b><br>
-<em>You got started. Now what?.</em></td>
+<em>You got started. Now what?</em></td>
 <td>A short talk on tech writing best practices.
 </td>
 </tr>
