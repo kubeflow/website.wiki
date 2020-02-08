@@ -42,4 +42,4 @@ Read the [doc sprinter's guide](/kubeflow/website/wiki/Sprinter's-Guide).
 
 ## Learning while you sprint
 
-We’re planning some lightning talks from UX researchers to help us shine up the way people experience Kubeflow. Technical writers will present tips on writing effectively. You’ll also be able to tap the knowledge of the members of the Kubeflow community who’ll be sprinting with you.
+During the doc sprint, technical writers and UX researchers will present lightning talks. Learn tips on writing effectively and shine up the way people experience Kubeflow. You’ll also be able to tap the knowledge of the members of the Kubeflow community who’ll be sprinting with you.
