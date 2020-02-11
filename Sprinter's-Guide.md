@@ -5,11 +5,9 @@ if you haven't already done so.
 
 ## Breaking news
 
-> Use [**Kubeflow v1.0 RC**](https://github.com/kubeflow/kfctl/releases) and [**master.kubeflow.org**](https://master.kubeflow.org/docs/).
+> Use [**Kubeflow v1.0 RC**](https://github.com/kubeflow/kfctl/releases).
 
 For samples and testing of docs, use the latest release candidate for Kubeflow v1.0.
-
-To see the latest version of the docs, look at `master.kubeflow.org`, not `www.kubeflow.org`. The website at `www.kubeflow.org` is currently pointing to the archived v0.7 docs. If you submit a PR, updates after PR merge will appear on `master.kubeflow.org`. Closer to the launch of Kubeflow v1.0, we'll point `www.kubeflow.org` back to master.
 
 ## What is a doc sprint?
 
@@ -29,14 +27,14 @@ choose to deploy your ML workloads locally or to a cloud environment. You can
 adapt the configuration files to suit your environment and the services that you
 want to use. 
 
-The Kubeflow website, [master.kubeflow.org](https://master.kubeflow.org/), describes the
+The Kubeflow website, [kubeflow.org](https://www.kubeflow.org/), describes the
 Kubeflow components and how to use them. The Kubeflow source code is on
 [github.com/kubeflow](https://github.com/kubeflow).
 
 ## About the docs
 
 During the doc sprint, you'll update the documentation that's published on the
-website at [master.kubeflow.org/docs](https://master.kubeflow.org/docs/). The source files
+website at [kubeflow.org/docs](https://www.kubeflow.org/docs/). The source files
 for the documentation are on
 [github.com/kubeflow/website](https://github.com/kubeflow/website).
 
@@ -64,14 +62,14 @@ If not, you can do it during the sprint:
         pull request (PR), the automated Googlebot will prompt you to do it.
     +   Read more about the CLA and the
         [Code of Conduct](https://github.com/kubeflow/community/blob/master/CODE_OF_CONDUCT.md)
-        in the [contributor guide](https://master.kubeflow.org/docs/about/contributing/).
+        in the [contributor guide](https://www.kubeflow.org/docs/about/contributing/).
 
 +   If you plan to work on tutorials that run Kubeflow on a particular cloud
     platform, you need to set up an account with that platform. Examples of
     cloud platforms include Google Cloud Platform (GCP), Amazon Web Services
     (AWS), IBM Cloud Private, and more. You can see the already-documented
     guides to setting up specific cloud environments in the
-    [Kubeflow getting-started guide](https://master.kubeflow.org/docs/started/getting-started/).
+    [Kubeflow getting-started guide](https://www.kubeflow.org/docs/started/getting-started/).
     (Note that your task in the doc  sprint may be to create such a guide for
     another platform. :) )
 +   The docs are written in Markdown (a lightweight markup language). Read a
@@ -124,7 +122,7 @@ Here are some useful guides to updating the docs:
     [GitHub guide to pull requests](https://help.github.com/en/articles/creating-a-pull-request)
     or ask a co-sprinter at the Kubeflow Doc Sprint.
 +   For guidance on writing effective documentation, see the
-    [style guide for the Kubeflow docs](https://master.kubeflow.org/docs/about/style-guide/).
+    [style guide for the Kubeflow docs](https://www.kubeflow.org/docs/about/style-guide/).
 
 ## Talking to each other
 
