@@ -124,7 +124,7 @@ of the tasks to tackle during the doc sprint:
         [https://github.com/kubeflow/website/issues/1019](https://github.com/kubeflow/website/issues/1019)
     +   Microsoft Azure: Test the Azure end-to-end example for Kubeflow
         1.0:
-        [https://master.kubeflow.org/docs/azure/azureendtoend/](https://master.kubeflow.org/docs/azure/azureendtoend/)
+        [https://www.kubeflow.org/docs/azure/azureendtoend/](https://www.kubeflow.org/docs/azure/azureendtoend/)
         (no issue created yet)
 
 +   AWS:
@@ -184,9 +184,9 @@ of the tasks to tackle during the doc sprint:
 
 +   _Can the tutorial be in a Jupyter notebook?_ Yes! We'll add a doc
     introducing the notebook and telling people how to
-    [run the notebook on Kubeflow](https://master.kubeflow.org/docs/notebooks/setup/).
+    [run the notebook on Kubeflow](https://www.kubeflow.org/docs/notebooks/setup/).
 +   _Where will we put the tutorials and other docs?_ The main location is
-    on [master.kubeflow.org](https://master.kubeflow.org/docs/).
+    on [www.kubeflow.org](https://www.kubeflow.org/docs/).
 
 ## What will you get out of it?
 
