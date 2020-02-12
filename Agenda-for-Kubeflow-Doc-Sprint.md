@@ -222,8 +222,14 @@ to demonstrate what we've achieved and
 describe further work required.</td>
 </tr>
 <tr>
-<td>4.30pm</td>
-<td>Close of Kubeflow Doc Sprint in Sunnyvale</td>
+<td>Approximately 4pm</td>
+<td>Close of Kubeflow Doc Sprint in Sunnyvale after demos.
+<p> But <b>it's not over after the demos!</b> You can continue with your doc sprint fixes.
+<ul>
+<li>If you're busy with a long tutorial, it's fine to take a few more days to finish it. We'll still count it in the doc sprint results.</li>
+<li>And if you want to knock off a few small issues too, that's great. We'll include those in the count until the end of this week.</li>
+</ul>
+</td>
 <td></td>
 </tr>
 </tbody>
