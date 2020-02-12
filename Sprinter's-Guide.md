@@ -157,7 +157,7 @@ If you have any questions, please contact
 ## Sprint demos
 
 Add your work to this doc, for mentioning during the sprint demos session:
-(LINK COMING SOON)
+https://bit.ly/2w30gYT
 
 ## Quick questions and answers
 
