@@ -63,3 +63,4 @@ These are the people taking part in the [Kubeflow Doc Sprint, February 2020](/ku
 | William Horton     | Compass      | Development of Kubeflow components and features |
 | Swikar Patel       | Self         | Development of Kubeflow components and features |
 | Václav Pavlín      | Red Hat      | Development of Kubeflow components and features |
+| johanWork          | Self         | Technical writing |
